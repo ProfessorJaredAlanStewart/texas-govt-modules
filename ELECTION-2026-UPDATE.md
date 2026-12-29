@@ -51,9 +51,11 @@ and listed in the integrity verifier's manual-fallback list.
 9. Civil Society: From Online Groups to Real-Life Action
 10. Your Turn: Taking Part in Tarrant County
 
-Ol' Stew (art from the Texas City Manager simulation) is the guide: his head
-replaces the emoji in the header, hero, and index card, and each section has
-an "Ol' Stew says" box. Section 7 links to the Texas City Manager simulation
+Ol' Stew is the guide: his head replaces the emoji in the header, hero, and
+index card, and each section has an "Ol' Stew says" box. The art is the
+five-pose set added Dec. 29, 2026 (`images/ol_stew_*.webp`: presenting, idea,
+cactus, empty pockets, hammock, plus a round head for small spots), the same
+set used in the simulations. Section 7 links to the Texas City Manager simulation
 as an optional, unscored exercise.
 
 Ol' Stew and the Pigeon Post flock are introduced on the trek's home page, in

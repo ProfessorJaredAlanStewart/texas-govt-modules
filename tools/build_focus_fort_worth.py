@@ -33,7 +33,7 @@ def P(t):
 
 import os
 
-STEW_IMG = "images/ol_stew_head.jpg"
+STEW_IMG = "images/ol_stew_head.webp"
 PHOTO_EXTS = (".jpg", ".jpeg", ".png", ".webp")
 
 
@@ -56,9 +56,15 @@ def figure(slot, fallback, alt, cap, credit=None):
             f'                    </figcaption>\n                </figure>\n')
 
 
-def stew(text):
-    return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
-            f'                    <img src="{STEW_IMG}" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">\n'
+def stew_pose(pose, width=None):
+    """Full-body Ol' Stew art: present, idea, cactus, broke, or hammock."""
+    w = width or (150 if pose == "hammock" else 84)
+    return f'<img src="images/ol_stew_{pose}.webp" alt="" width="{w}" style="width:{w}px; height:auto; flex-shrink:0;" loading="lazy">'
+
+
+def stew(text, pose="idea"):
+    return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:center;">\n'
+            f'                    {stew_pose(pose)}\n'
             '                    <div style="flex:1 1 220px; min-width:0;">\n'
             '                        <div class="definition-term">Ol&#39; Stew says</div>\n'
             f'                        <div>{text}</div>\n'
@@ -143,7 +149,7 @@ def guides_box(g):
             '                </summary>\n'
             '                <div class="guides-body">\n'
             '                    <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
-            f'                        <img src="{STEW_IMG}" alt="Ol&#39; Stew, a line drawing of a man in a cowboy hat" width="96" height="96" style="width:96px; height:96px; border-radius:50%; border:2px solid #005a87; flex-shrink:0;">\n'
+            f'                        <img src="images/ol_stew_cactus.webp" alt="Ol&#39; Stew, a cartoon figure in a gray cowboy hat, navy blazer, and red plaid shirt, holding a potted cactus and a paintbrush" width="124" style="width:124px; height:auto; flex-shrink:0;">\n'
             f'                        <div style="flex:1 1 260px; min-width:0;"><h4 style="margin-top:0;">Ol&#39; Stew, your guide</h4><p>{g["bio"]}</p></div>\n'
             '                    </div>\n'
             f'                    <h4>&#128330;&#65039; The Pigeon Post newsroom</h4>\n                    <p>{g["intro"]}</p>\n'
@@ -154,7 +160,7 @@ def guides_box(g):
 
 def gamebox(title, text, url):
     return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
-            f'                    <img src="{STEW_IMG}" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">\n'
+            f'                    {stew_pose("present")}\n'
             '                    <div style="flex:1 1 220px; min-width:0;">\n'
             f'                        <div class="definition-term">&#127918; {title}</div>\n'
             f'                        <div>{text}</div>\n'
