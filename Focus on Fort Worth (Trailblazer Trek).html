@@ -819,6 +819,26 @@
         .chapter-image figcaption .img-credit { display: block; font-size: 0.85em; color: #757575; margin-top: 3px; }
         @media (max-width: 768px) { .chapter-image img { width: 100%; } }
     </style>
+    <style>
+        .guides-box { background:#ffffff; border-radius:15px; border-left:6px solid #b8860b; box-shadow:0 4px 20px rgba(0,0,0,0.08); margin-bottom:2rem; }
+        .guides-box summary { cursor:pointer; padding:1.1rem 1.5rem; display:flex; align-items:center; gap:1rem; flex-wrap:wrap; list-style:none; }
+        .guides-box summary::-webkit-details-marker { display:none; }
+        .guides-box summary::after { content:"+"; margin-left:auto; font-size:1.8rem; line-height:1; font-weight:700; color:#00406e; }
+        .guides-box[open] summary::after { content:"\2212"; }
+        .guides-box summary:focus-visible { outline:3px solid #b8860b; outline-offset:3px; border-radius:12px; }
+        .guides-faces { display:flex; align-items:flex-end; flex-shrink:0; }
+        .guides-faces img.stew { width:64px; height:64px; border-radius:50%; border:2px solid #005a87; }
+        .guides-faces img.bird { width:52px; height:auto; margin-left:-10px; }
+        .guides-title { flex:1 1 240px; min-width:0; }
+        .guides-title b { display:block; font-size:1.2rem; color:#002b5c; }
+        .guides-title span { font-size:0.92rem; color:#555555; }
+        .guides-body { padding:0 1.5rem 1.5rem; }
+        .guides-body h4 { color:#002b5c; margin:1.25rem 0 0.5rem; }
+        .guides-flock { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1rem; }
+        .guides-flock > div { flex:1 1 118px; max-width:190px; text-align:center; font-size:0.88rem; }
+        .guides-flock img { width:96px; height:auto; }
+        .guides-flock b { display:block; font-size:1rem; }
+    </style>
 </head>
 <body>
     <!-- Fixed Header -->
@@ -857,6 +877,79 @@
                 </div>
             </div>
 
+            <details class="guides-box">
+                <summary>
+                    <span class="guides-faces"><img class="stew" src="images/ol_stew_head.jpg" alt=""><img class="bird" src="images/pigeon_ma_ferguson.webp" alt=""><img class="bird" src="images/pigeon_roberta.webp" alt=""></span>
+                    <span class="guides-title"><b>Meet your guides: Ol&#39; Stew and the Pigeon Post</b><span>A retired professor and eleven messenger pigeons cover this county for you. Open this box to meet them. Optional, but they would like you to visit.</span></span>
+                </summary>
+                <div class="guides-body">
+                    <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">
+                        <img src="images/ol_stew_head.jpg" alt="Ol&#39; Stew, a line drawing of a man in a cowboy hat" width="96" height="96" style="width:96px; height:96px; border-radius:50%; border:2px solid #005a87; flex-shrink:0;">
+                        <div style="flex:1 1 260px; min-width:0;"><h4 style="margin-top:0;">Ol&#39; Stew, your guide</h4><p>Ol&#39; Stew taught Texas Government for a long, long time, until the day he noticed his pigeons listened better than his 8 a.m. section. Now he raises messenger pigeons and runs a card table on US-287, where he sells &lsquo;genuine highway cacti&rsquo; and handmade KISS figurines. The cacti are rescues. He digs them out of the highway median the night before the state mowers come through, names each one after a Texas governor, and sells them as &lsquo;certified pre-owned.&rsquo; He knows how local government really works, and he will tell you whether you asked or not. Look for the boxes marked <strong>Ol&#39; Stew says</strong> in every section.</p></div>
+                    </div>
+                    <h4>&#128330;&#65039; The Pigeon Post newsroom</h4>
+                    <p>Ol&#39; Stew does not cover this county alone. Every one of his pigeons has a beat. They sit in rafters, on stoplights, and on courthouse ledges where reporters are not allowed, and they file the dispatches you will find throughout this trek under the heading <strong>Pigeon Post</strong>. Everything they report is true. The commentary is their own.</p>
+                    <div class="guides-flock">
+                        <div>
+                            <img src="images/pigeon_ma_ferguson.webp" alt="Ma Ferguson, a gray pigeon with an enormous silver bouffant and pearl earrings" width="96" loading="lazy">
+                            <b>Ma Ferguson</b>
+                            Coop manager and assignment editor. Named after the cactus, not the governor. Has never lost a staring contest. Do not touch the hair.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_roberta.webp" alt="Roberta, a pigeon in a judge&#39;s robe and powdered wig holding a gavel" width="96" loading="lazy">
+                            <b>Roberta</b>
+                            Rafters correspondent, public meetings. Named for the Rules of Order. Will call a point of order on a squirrel.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_scout.webp" alt="Scout, a pigeon in an aviator cap and goggles with binoculars and a Texas flag patch" width="96" loading="lazy">
+                            <b>Scout</b>
+                            Aerial reconnaissance. Sees district lines from 400 feet. Holds frequent-flyer status in three rival cities.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_farm_to_market_fred.webp" alt="Farm-to-Market Fred, a pigeon in an FM trucker cap and a high-visibility vest holding a traffic cone" width="96" loading="lazy">
+                            <b>Farm-to-Market Fred</b>
+                            Traffic and transportation. Files from the top of a stoplight. Has opinions about every four-way stop in Texas.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_penny.webp" alt="Penny, a pigeon in spectacles, pearls, and a burgundy jacket clutching a money bag" width="96" loading="lazy">
+                            <b>Penny</b>
+                            Money desk. Can spot a deficit from 400 feet. Balances the coop&#39;s books to the last sunflower seed.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_stormy.webp" alt="Stormy, a pigeon in a yellow raincoat and rain boots carrying a weather vane" width="96" loading="lazy">
+                            <b>Stormy</b>
+                            Political weather. Has evacuated for 41 storms. Eleven were real.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_spindletop.webp" alt="Spindletop, a pigeon in an oilfield hard hat holding rolled-up plans" width="96" loading="lazy">
+                            <b>Spindletop</b>
+                            Business desk. Attends the chamber luncheon for the rolls. Struck oil once. It was salad dressing.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_sam_houston.webp" alt="Sam Houston, a pigeon in a cowboy hat, red bandana, and a vest with a star" width="96" loading="lazy">
+                            <b>Sam Houston</b>
+                            Housing and rooftops. Has never met a rooftop he didn&#39;t like.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_dewey.webp" alt="Dewey, a pigeon in a bow tie and vest carrying a stack of books labeled Taxes, Bonds, Council, and Growth" width="96" loading="lazy">
+                            <b>Dewey</b>
+                            Library and long explanations. Overdue fines: zero. Opinions about overdue fines: many.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_mockingbird.webp" alt="Mockingbird, a pigeon in a feathered hat and a cape embroidered with a mockingbird" width="96" loading="lazy">
+                            <b>Mockingbird</b>
+                            Neighborhood desk. Listens in on the neighborhoods. She is a pigeon. The name is aspirational.
+                        </div>
+                        <div>
+                            <img src="images/pigeon_lady_bird.webp" alt="Lady Bird, a pigeon with an updo, pearls, and a blue dress holding a rolled blueprint" width="96" loading="lazy">
+                            <b>Lady Bird</b>
+                            Water and sewer. Has opinions about your pipes. It is &lsquo;messenger pigeon.&rsquo; Do not say &lsquo;carrier.&rsquo;
+                        </div>
+                    </div>
+                    <p style="margin-top:1.25rem; font-style:italic; text-align:center;">The dispatches are not scored and are not on any quiz. The pigeons would still like you to read them.</p>
+                </div>
+            </details>
+
             <div class="name-input-section">
                 <h3 style="text-align: center;">🎓 Welcome, Trailblazer!</h3>
                 <p>Enter your name to begin your journey through Fort Worth and Tarrant County politics:</p>
@@ -876,7 +969,7 @@
                 <div class="section-card" id="card1" onclick="navigateToSection(1)">
                     <div class="section-number">1</div>
                     <h3>Why Tarrant County Is Worth Watching</h3>
-                    <p>Why a closely divided county of two million people is a preview of Texas, who the players are, a five-year timeline, and the pigeons who cover it all.</p>
+                    <p>Why a closely divided county of two million people is a preview of Texas, who the players are, and a five-year timeline.</p>
                     <div class="points-indicator">&#127775; 170 points available</div>
                 </div>
 
@@ -911,8 +1004,8 @@
                 <div class="section-card" id="card6" onclick="navigateToSection(6)">
                     <div class="section-number">6</div>
                     <h3>November 2026: The County Changes Hands</h3>
-                    <p>The November 2026 results, a gerrymander that backfired, and three ways to explain what happened.</p>
-                    <div class="points-indicator">&#127775; 205 points available</div>
+                    <p>The November 2026 results, a gerrymander that backfired, three ways to explain what happened, and a look inside a county party.</p>
+                    <div class="points-indicator">&#127775; 220 points available</div>
                 </div>
 
                 <div class="section-card" id="card7" onclick="navigateToSection(7)">
@@ -932,8 +1025,8 @@
                 <div class="section-card" id="card9" onclick="navigateToSection(9)">
                     <div class="section-number">9</div>
                     <h3>Civil Society: From Online Groups to Real-Life Action</h3>
-                    <p>How online groups become real-life community support and activism, on the left, the right, and in between.</p>
-                    <div class="points-indicator">&#127775; 235 points available</div>
+                    <p>How groups become real-life community support and activism, with one case study from the left and one from the right.</p>
+                    <div class="points-indicator">&#127775; 250 points available</div>
                 </div>
 
                 <div class="section-card" id="card10" onclick="navigateToSection(10)">
@@ -986,68 +1079,7 @@
                     <img src="images/ol_stew_head.jpg" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">
                     <div style="flex:1 1 220px; min-width:0;">
                         <div class="definition-term">Ol&#39; Stew says</div>
-                        <div>Howdy. I&#39;m Ol&#39; Stew. I taught Texas Government until my pigeons started paying better attention than my 8 a.m. section. I&#39;ll ride along and point out what to watch for. First tip: local politics is the only politics where you can walk into the room, sign a card, and talk to the people in charge. Keep that in mind as we go.</div>
-                    </div>
-                </div>
-                <div class="definition-box" style="background:#fbf6e9; border-left:5px solid #b8860b;">
-                    <div class="definition-term">&#128330;&#65039; Meet the Flock: the Pigeon Post newsroom</div>
-                    <div>Ol&#39; Stew does not cover this county alone. He raises messenger pigeons, and every one of them has a beat. They sit in rafters, on stoplights, and on courthouse ledges where reporters are not allowed, and they file dispatches you will find throughout this trek under the heading <strong>Pigeon Post</strong>. Everything they report is true. The commentary is their own.</div>
-                    <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1rem;">
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_ma_ferguson.webp" alt="Ma Ferguson, a gray pigeon with an enormous silver bouffant and pearl earrings" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Ma Ferguson</div>
-                            <div style="font-size:0.88rem;">Coop manager and assignment editor. Named after the cactus, not the governor. Has never lost a staring contest. Do not touch the hair.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_roberta.webp" alt="Roberta, a pigeon in a judge&#39;s robe and powdered wig holding a gavel" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Roberta</div>
-                            <div style="font-size:0.88rem;">Rafters correspondent, public meetings. Named for the Rules of Order. Will call a point of order on a squirrel.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_scout.webp" alt="Scout, a pigeon in an aviator cap and goggles with binoculars and a Texas flag patch" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Scout</div>
-                            <div style="font-size:0.88rem;">Aerial reconnaissance. Sees district lines from 400 feet. Holds frequent-flyer status in three rival cities.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_farm_to_market_fred.webp" alt="Farm-to-Market Fred, a pigeon in an FM trucker cap and a high-visibility vest holding a traffic cone" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Farm-to-Market Fred</div>
-                            <div style="font-size:0.88rem;">Traffic and transportation. Files from the top of a stoplight. Has opinions about every four-way stop in Texas.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_penny.webp" alt="Penny, a pigeon in spectacles, pearls, and a burgundy jacket clutching a money bag" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Penny</div>
-                            <div style="font-size:0.88rem;">Money desk. Can spot a deficit from 400 feet. Balances the coop&#39;s books to the last sunflower seed.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_stormy.webp" alt="Stormy, a pigeon in a yellow raincoat and rain boots carrying a weather vane" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Stormy</div>
-                            <div style="font-size:0.88rem;">Political weather. Has evacuated for 41 storms. Eleven were real.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_spindletop.webp" alt="Spindletop, a pigeon in an oilfield hard hat holding rolled-up plans" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Spindletop</div>
-                            <div style="font-size:0.88rem;">Business desk. Attends the chamber luncheon for the rolls. Struck oil once. It was salad dressing.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_sam_houston.webp" alt="Sam Houston, a pigeon in a cowboy hat, red bandana, and a vest with a star" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Sam Houston</div>
-                            <div style="font-size:0.88rem;">Housing and rooftops. Has never met a rooftop he didn&#39;t like.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_dewey.webp" alt="Dewey, a pigeon in a bow tie and vest carrying a stack of books labeled Taxes, Bonds, Council, and Growth" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Dewey</div>
-                            <div style="font-size:0.88rem;">Library and long explanations. Overdue fines: zero. Opinions about overdue fines: many.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_mockingbird.webp" alt="Mockingbird, a pigeon in a feathered hat and a cape embroidered with a mockingbird" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Mockingbird</div>
-                            <div style="font-size:0.88rem;">Neighborhood desk. Listens in on the neighborhoods. She is a pigeon. The name is aspirational.</div>
-                        </div>
-                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">
-                            <img src="images/pigeon_lady_bird.webp" alt="Lady Bird, a pigeon with an updo, pearls, and a blue dress holding a rolled blueprint" width="96" style="width:96px; height:auto;" loading="lazy">
-                            <div style="font-weight:700;">Lady Bird</div>
-                            <div style="font-size:0.88rem;">Water and sewer. Has opinions about your pipes. It is &lsquo;messenger pigeon.&rsquo; Do not say &lsquo;carrier.&rsquo;</div>
-                        </div>
+                        <div>First tip, and it&#39;s free: local politics is the only politics where you can walk into the room, sign a card, and talk to the people in charge. Keep that in mind as we go. And if you skipped the introductions on the home page, the pigeons noticed. They notice everything.</div>
                     </div>
                 </div>
                 <div class="interactive-card" onclick="revealCard(this, 'card1-1', 15)">
@@ -1071,6 +1103,7 @@
                         <p><strong>Taylor Rehmet (D)</strong> &mdash; union machinist and Air Force veteran who won state Senate District 9 in a January 2026 special election. <strong>Leigh Wambsganss (R)</strong> &mdash; conservative activist he defeated twice.</p>
                         <p><strong>Mattie Parker</strong> &mdash; Fort Worth mayor since 2021; not seeking reelection in 2027. <strong>Jay Chapa</strong> &mdash; Fort Worth city manager since January 2025.</p>
                         <p><strong>Mike Morath</strong> &mdash; state education commissioner who ordered the takeover of Fort Worth ISD. <strong>Peter Licata</strong> &mdash; the superintendent the state installed. <strong>Pete Geren</strong> &mdash; president of the appointed board of managers.</p>
+                        <p><strong>Bo French (R)</strong> &mdash; chair of the county Republican Party, 2023&ndash;2025, and the party&#39;s 2026 nominee for railroad commissioner. <strong>Julie McCarty</strong> &mdash; founder of True Texas Project, a conservative grassroots group that began in northeast Tarrant County.</p>
                         <p><strong>Clint Ludwig</strong> &mdash; the county&#39;s appointed elections administrator, a nonpartisan staff position.</p>
                     </div>
                 </div>
@@ -1078,7 +1111,7 @@
                     <div class="card-prompt">&#128269; Click to explore: A five-year timeline</div>
                     <div class="card-content">
                         <p><strong>+15 points!</strong> &#128197; From one election to the next!</p>
-                        <p><strong>Nov. 2022</strong> &mdash; O&#39;Hare elected county judge. <strong>2023</strong> &mdash; county adopts its first homestead exemption and cuts its tax rate; an election integrity task force is formed; the elections administrator resigns.</p>
+                        <p><strong>Nov. 2022</strong> &mdash; O&#39;Hare elected county judge. <strong>2023</strong> &mdash; county adopts its first homestead exemption and cuts its tax rate; an election integrity task force is formed; the elections administrator resigns; Republican precinct chairs elect Bo French county party chair.</p>
                         <p><strong>2024</strong> &mdash; speakers are banned from commissioners court; a push to close campus early-voting sites fails 4&ndash;1. <strong>Dec. 2024</strong> &mdash; Fort Worth hires Jay Chapa as city manager.</p>
                         <p><strong>Jan. 2025</strong> &mdash; new meeting-decorum policy, 3&ndash;2. <strong>June 2025</strong> &mdash; commissioner precincts redrawn mid-decade, 3&ndash;2. <strong>Aug. 2025</strong> &mdash; Election Day polling sites cut for the November 2025 election. <strong>Oct. 2025</strong> &mdash; state orders takeover of Fort Worth ISD.</p>
                         <p><strong>Jan. 31, 2026</strong> &mdash; Rehmet wins Senate District 9. <strong>Aug.&ndash;Sept. 2026</strong> &mdash; polling-place fight. <strong>Nov. 3, 2026</strong> &mdash; Democrats win every contested countywide race. <strong>Dec. 3, 2026</strong> &mdash; Parker announces she will not run again.</p>
@@ -1526,6 +1559,7 @@
                     <ul>
                         <li>Summarize the results of the November 2026 election in Tarrant County.</li>
                         <li>Compare explanations for the outcome, including national conditions, local decisions, and redistricting.</li>
+                        <li>Describe how a county party is organized and who can hold its leaders accountable.</li>
                     </ul>
                 </div>
 
@@ -1555,6 +1589,34 @@
                         <p><strong>Local decisions.</strong> Others point to choices made close to home: the precinct redistricting, the polling-place cuts, and the removals and arrests at commissioners court. After the election, eighteen Republicans, including former Mayor Betsy Price and former state Senate candidate John Huffman, signed an open letter arguing that county party leaders had driven away persuadable voters. Two days later, seventy-six party leaders and volunteers answered with their own letter defending the leadership and pointing to record turnout and fundraising.</p>
                         <p><strong>A changing county.</strong> A third view stresses long-term growth and demographic change that had been narrowing Republican margins for a decade, and the swing of Latino voters back toward Democrats.</p>
                         <p>Careful analysts resist picking just one. Elections have many causes at once, and the honest answer to &ldquo;why did this happen?&rdquo; is usually a weighted combination. Commissioner Krause called the result a &ldquo;wake-up call&rdquo; for his party; whether it is a turning point or a one-year swing is exactly what the 2028 elections will test.</p>
+                    </div>
+                </div>
+                <div class="interactive-card" onclick="revealCard(this, 'card6-3', 15)">
+                    <div class="card-prompt">&#128269; Click to explore: Inside a county party: the Bo French years</div>
+                    <div class="card-content">
+                        <p><strong>+15 points!</strong> &#128499;&#65039; Who runs a county party, and who can remove its leader?</p>
+                        <p>Chapter 10 described party organization on paper. Tarrant County supplied a live example. Each party in each county is led by a <strong>county chair</strong>, elected countywide in the party primary every two years, and by <strong>precinct chairs</strong>, volunteers elected from each voting precinct. Together they form the county executive committee, which helps run the primary, recruits candidates, raises money, and turns out voters. When a chair leaves in the middle of a term, the precinct chairs choose the replacement.</p>
+                        <p>That is how <strong>Bo French</strong> got the job. A Fort Worth businessman, he had twice challenged longtime Republican state Representative Charlie Geren in primaries, in 2016 and 2018, and lost both times. He later served as chief executive of Don Huffines&#39;s 2022 campaign for governor. In October 2023 the sitting county chair resigned to run for tax assessor-collector, and the precinct chairs elected French on the final ballot, 118 to 104. He promised to unify the party and raise money, and he said his goal was to &ldquo;make Tarrant County inhospitable for Democrats.&rdquo; County Judge O&#39;Hare, himself a former county chair, was among those who congratulated him.</p>
+                        <p><strong>What he pointed to.</strong> French said the party raised record sums under his leadership, and Donald Trump carried the county in November 2024 after losing it in 2020. He also pressed Republican officeholders to follow the party&#39;s lead. Section 4 described the push to remove campus early-voting sites and the resolution the party passed after two Republican commissioners voted no.</p>
+                        <p><strong>What drew criticism.</strong> In October 2024 French used slurs for gay people and for people with disabilities in social media posts. Some Republican officials and precinct chairs condemned him; other precinct chairs defended him. In June 2025 he posted a poll asking whether Jews or Muslims were the bigger threat to America. Lieutenant Governor Dan Patrick called for his immediate resignation, and U.S. Senator John Cornyn, Mayor Mattie Parker, Commissioner Manny Ramirez, and several lawmakers who represent Tarrant County criticized the post. French deleted the poll, said he regretted it, and said people had &ldquo;misunderstood the intent.&rdquo; He rejected the charge of antisemitism, said the party establishment was attacking him for his America First views, and refused to resign.</p>
+                        <p><strong>The civics lesson.</strong> Notice who could act. A lieutenant governor and a U.S. senator have no authority over a county chair. Removal was up to the county&#39;s own precinct chairs or the state party&#39;s executive committee. The precinct chairs met in July 2025 and took no action. American parties are built from the bottom up, and the people at the bottom do not take orders from the people at the top.</p>
+                        <p><strong>The statewide race.</strong> In November 2025 French resigned as chair to run for the Railroad Commission, the three-member agency that regulates oil and gas (Chapter 5). The Republican incumbent had the backing of state party leaders and the state&#39;s largest oil and gas trade association. French campaigned mostly on ending diversity programs and opposing what he called radical Islam. Each man drew about 32 percent in the March 2026 primary, and French won the May runoff, 663,679 votes to 648,978. In September he posted a photo of University of Texas students, many of South Asian descent, celebrating a football win, and wrote that it showed Americans being displaced by foreigners. Cornyn called him &ldquo;an embarrassment to the Republican Party&rdquo; and said he would not vote for him. Other Republicans stood by him, and French said his posts were about immigration policy, not race. On November 3 he lost to Democrat Jon Rosenthal by about seven points statewide, the first Democratic win for a commission seat in more than thirty years. In Tarrant County he lost 408,527 votes to 299,644, a margin of about fifteen points.</p>
+                        <p><strong>Two readings.</strong> Critics inside the party argue that this style of politics drives persuadable voters away, the complaint the open letter described above made about county party leadership. Defenders of the party&#39;s direction answer that Republican primary voters chose French over an incumbent, that the county party set turnout and fundraising records, and that Republicans lost everywhere in 2026. His successor as chair said the party has room for many viewpoints. The numbers do not settle the argument. French lost his home county by about fifteen points; the county judge at the top of the local ticket lost it by about twelve. That is a gap, but not a large one.</p>
+                        <p>What the episode shows most clearly is the difference between a <strong>primary electorate</strong> and a <strong>general electorate</strong>. About 1.3 million Texans voted in the runoff that nominated French. More than nine million voted in November. A message that wins the first group does not have to win the second, and both parties have learned that the hard way.</p>
+                    </div>
+                </div>
+                <figure class="chapter-image">
+                    <img src="images/fw_bo_french.jpg" alt="Bo French, in a gray quarter-zip pullover over a checked shirt, stands on a sidewalk beside a row of storefronts" loading="lazy">
+                    <figcaption>Bo French chaired the Tarrant County Republican Party from October 2023 to November 2025 and was the Republican nominee for railroad commissioner in 2026.
+                        <span class="img-credit">Photo provided to the course; photographer credit pending</span>
+                    </figcaption>
+                </figure>
+                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start; background:#fbf6e9; border-left:5px solid #b8860b;">
+                    <img src="images/pigeon_roberta.webp" alt="Roberta, a pigeon in a judge&#39;s robe and powdered wig holding a gavel" width="84" style="width:84px; height:auto; flex-shrink:0;" loading="lazy">
+                    <div style="flex:1 1 220px; min-width:0;">
+                        <div style="font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700; color:#7a5c00;">&#128330;&#65039; Pigeon Post &middot; Filed from the back row, county executive committee</div>
+                        <div class="definition-term" style="margin-top:0.15rem;">Roberta <span style="font-weight:400; font-size:0.9em;">&mdash; Rafters correspondent, public meetings</span></div>
+                        <div>Point of order. The smallest election in this trek had 222 voters. In October 2023 the precinct chairs of what was then the largest Republican-led county in America chose their party&#39;s leader 118 to 104. I have seen wider margins at a bird feeder. Precinct chair is an unpaid office on the primary ballot. There is no filing fee, and in both parties many of those seats sit empty because nobody asks for them. If you have ever wanted to be one two-hundred-twenty-second of an important decision, the line to sign up is short. I checked. I was the line.</div>
                     </div>
                 </div>
                 <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start; background:#fbf6e9; border-left:5px solid #b8860b;">
@@ -1911,12 +1973,36 @@
                         <span class="img-credit">Used with permission</span>
                     </figcaption>
                 </figure>
+                <div class="interactive-card" onclick="revealCard(this, 'card9-5', 15)">
+                    <div class="card-prompt">&#128269; Click to explore: Case study on the right: True Texas Project</div>
+                    <div class="card-content">
+                        <p><strong>+15 points!</strong> &#127482;&#127480; From a Tax Day rally to a statewide network!</p>
+                        <p>The Weird Moms have a counterpart on the other end of the political spectrum, in the county&#39;s northeast suburbs, and it is nine years older. In the spring of 2009 a Grapevine couple, Julie and Fred McCarty, went to a Tax Day rally at the Dallas County Courthouse, where organizers were asking for a tea party chapter in every city. They signed up that day. Julie McCarty, then 38, was home raising a toddler and had never been involved in politics. Their Grapevine chapter became the <strong>NE Tarrant Tea Party</strong>, and by 2015 the <em>Texas Tribune</em> was describing it as arguably the most influential tea party group in the state.</p>
+                        <p><strong>How it works.</strong> The model is simple: a monthly meeting open to anyone, with a speaker, no dues, and no membership rolls. A political action committee collects small donations; in the first half of 2015 it raised about $21,000 from roughly 130 donors. The group questions candidates face to face and concentrates on Republican primaries, where turnout is low and a few hundred committed volunteers can make the difference. In 2012 it helped a challenger unseat a Republican incumbent in a Southlake-based Texas House district, and it helped elect some of the most conservative members of the Legislature. It has lost, too. A school board candidate it backed in Grapevine-Colleyville was defeated in 2014, and the legislator it helped elect in 2012 later broke with it.</p>
+                        <p><strong>A controversy and a new name.</strong> In August 2019 a gunman killed 23 people at an El Paso Walmart. Julie McCarty wrote on social media that she did not condone the attack but understood where the gunman was coming from. Within weeks, at its tenth-anniversary celebration, the group took a new name, <strong>True Texas Project</strong>, and it has since added chapters in other parts of the state. Some Republican officials stopped working with it. Others, including statewide officeholders, kept speaking at its meetings. In 2022 the Southern Poverty Law Center, a civil-rights organization whose listings many conservatives dispute, added True Texas Project to its list of extremist groups.</p>
+                        <p><strong>A First Amendment test.</strong> In 2024 the group booked the city-owned Fort Worth Botanic Garden for a fifteenth-anniversary conference. Its agenda included a session on what it called a &ldquo;war on white America&rdquo; and another on great replacement theory. After news coverage, several speakers withdrew and the garden&#39;s managers canceled the booking. Two days later, after the group&#39;s lawyer contacted City Hall, the city ordered the event reinstated. More than fifty people protested outside when it was held. McCarty said the criticism was an attempt to silence the group. The episode pairs with Section 2. When government owns the room, it generally may not decide who uses it according to their viewpoint, and that rule protects speech many people find offensive as fully as it protects a critic at the commissioners court microphone.</p>
+                        <p><strong>2026.</strong> The group&#39;s September 2026 meeting in Euless, advertised as &lsquo;Keeping Tarrant County RED,&rsquo; drew about a hundred people. County Judge O&#39;Hare told them that a Democratic county government would mean higher taxes and more crime, and that local Republicans were &ldquo;sounding the alarm.&rdquo; Two protesters who shouted objections to the polling-place cuts were removed by other attendees. McCarty said the group, which usually concentrates on primaries, was joining the county party&#39;s phone and text banks for November.</p>
+                        <p><strong>Compare the two case studies.</strong> A parent with no political experience. An open door. Regular meetings in person. Volunteers who learn to organize. Eventually, elected officials in the room. The mechanics are the same; the goals are opposed. Putnam drew a distinction that helps here. <strong>Bonding</strong> social capital ties together people who are already alike. <strong>Bridging</strong> social capital connects people who are different. Both kinds get people involved. A fair question to ask of any group, including the ones you agree with, is which kind it is building.</p>
+                    </div>
+                </div>
+                <figure class="chapter-image">
+                    <img src="images/fw_true_texas_meeting.jpg" alt="A speaker holding a microphone addresses a full room of seated people beneath a projection screen showing the True Texas Project logo, with U.S. and Texas flags on either side" loading="lazy">
+                    <figcaption>A True Texas Project meeting. The group began in 2009 as the NE Tarrant Tea Party and still runs on the same model: a monthly meeting, a speaker, and a room full of volunteers.
+                        <span class="img-credit">Photo provided to the course; photographer credit pending</span>
+                    </figcaption>
+                </figure>
+                <figure class="chapter-image">
+                    <img style="width:420px;" src="images/fw_true_texas_flyer.jpg" alt="A True Texas Project flyer headed Keeping Tarrant County RED, listing a September 14 meeting at the Texas Star Golf Course in Euless with a prayer gathering at 6 p.m., and naming Tim O&#39;Hare, Phil Sorrells, and Manny Ramirez as speakers" loading="lazy">
+                    <figcaption>A primary source: the group&#39;s flyer for its September 14, 2026 meeting. Read it the way a political scientist would. Who is the audience? What does &lsquo;no dues, no fees, no memberships, no RSVPs&rsquo; tell you about how the group lowers the cost of showing up? Of the three officials advertised, only the county judge attended.
+                        <span class="img-credit">Flyer: True Texas Project</span>
+                    </figcaption>
+                </figure>
                 <div class="interactive-card" onclick="revealCard(this, 'card9-3', 15)">
                     <div class="card-prompt">&#128269; Click to explore: Same tools, different goals: organizing across the spectrum</div>
                     <div class="card-content">
                         <p><strong>+15 points!</strong> &#127757; Nobody owns the playbook!</p>
-                        <p>Online-to-offline organizing is not a left-wing or right-wing technique. In Tarrant County, conservatives arguably got there first.</p>
-                        <p><strong>On the right.</strong> A North Texas tea party group, now called True Texas Project, has for years used email lists and meetings to turn out members; in 2024 it urged supporters to press commissioners to drop campus voting sites. In 2022 a political committee tied to a Christian conservative cellphone company recruited, funded, and elected slates of school board candidates in several Tarrant County suburbs, building on parent networks that formed during pandemic-era school disputes. Large congregations such as Mercy Culture Church have encouraged members to run for office and to turn out at public meetings. County Republican precinct chairs, all volunteers, publicly pressured their own commissioners over votes.</p>
+                        <p>Online-to-offline organizing is not a left-wing or right-wing technique. In Tarrant County, as the case study above shows, conservatives got there first.</p>
+                        <p><strong>On the right.</strong> True Texas Project is the oldest example but not the only one, and in 2024 it urged supporters to press commissioners to drop campus voting sites. In 2022 a political committee tied to a Christian conservative cellphone company recruited, funded, and elected slates of school board candidates in several Tarrant County suburbs, building on parent networks that formed during pandemic-era school disputes. Large congregations such as Mercy Culture Church have encouraged members to run for office and to turn out at public meetings. County Republican precinct chairs, all volunteers, publicly pressured their own commissioners over votes.</p>
                         <p><strong>On the left.</strong> Alongside the groups already described, organizations such as the Texas Organizing Project and student voter-registration groups at UT Arlington worked on turnout, and legal groups filed the lawsuits covered in Sections 3 and 4.</p>
                         <p><strong>Nonpartisan.</strong> The League of Women Voters of Tarrant County registers voters, publishes voter guides, observes local government, and joined the redistricting litigation. Chambers of commerce, unions, neighborhood associations, and PTAs all do versions of the same work.</p>
                         <p>The lesson is not about any one group&#39;s politics. It is that organized people have more influence over local government than unorganized ones, and that the tools for getting organized have never been cheaper.</p>
@@ -2073,7 +2159,7 @@
                 <p>Use this page to review Focus on Fort Worth. It gathers the summary, key terms, self-check review questions, critical-thinking prompts, and sources. This page is for study only and is not scored. Content is current as of late December 2026; officeholders and election dates change, so confirm current details with the sources below.</p>
 
                 <h3>&#128221; Summary</h3>
-                <p>This special trek is a crash course in Fort Worth politics. <strong>Tarrant County</strong> was long the largest Republican-led county in Texas and a closely divided <strong>bellwether</strong>. From 2023 to 2026 County Judge Tim O&#39;Hare and a 3&ndash;2 Republican <strong>commissioners court</strong> cut taxes and spending as promised, and also used the court&#39;s ordinary powers in ways that became countywide controversies: a <strong>decorum policy</strong> and removals of speakers that raised First Amendment questions, a <strong>mid-decade redistricting</strong> in 2025 that officials said was meant to elect another Republican and that courts upheld as partisan rather than racial, and repeated reductions in <strong>polling places</strong> defended as efficient under <strong>countywide vote centers</strong> and attacked as barriers to voting. A January 2026 <strong>special election runoff</strong> flipped Senate District 9 after more than three decades of Republican control, and in November 2026 Democrats won every contested countywide race and a 4&ndash;1 majority on the court, making the 2025 map a textbook <strong>dummymander</strong>. Analysts attribute the result to some mix of national conditions, local decisions, and long-term change. At City Hall, Fort Worth&#39;s <strong>nonpartisan</strong>, <strong>council-manager</strong> government is run day to day by an appointed <strong>city manager</strong> and faces an <strong>open-seat</strong> mayoral election in May 2027. Fort Worth ISD has been under a <strong>state takeover</strong> since 2025, a case that sets local democratic control against state accountability. Beneath all of it sits <strong>civil society</strong>: groups that often begin online, build <strong>social capital</strong> in person, and end up delivering groceries, filling meeting rooms, and running candidates, on the right as well as the left. Throughout, the aim is to describe what happened and lay out the competing arguments, not to tell you which side is right.</p>
+                <p>This special trek is a crash course in Fort Worth politics. <strong>Tarrant County</strong> was long the largest Republican-led county in Texas and a closely divided <strong>bellwether</strong>. From 2023 to 2026 County Judge Tim O&#39;Hare and a 3&ndash;2 Republican <strong>commissioners court</strong> cut taxes and spending as promised, and also used the court&#39;s ordinary powers in ways that became countywide controversies: a <strong>decorum policy</strong> and removals of speakers that raised First Amendment questions, a <strong>mid-decade redistricting</strong> in 2025 that officials said was meant to elect another Republican and that courts upheld as partisan rather than racial, and repeated reductions in <strong>polling places</strong> defended as efficient under <strong>countywide vote centers</strong> and attacked as barriers to voting. A January 2026 <strong>special election runoff</strong> flipped Senate District 9 after more than three decades of Republican control, and in November 2026 Democrats won every contested countywide race and a 4&ndash;1 majority on the court, making the 2025 map a textbook <strong>dummymander</strong>. Analysts attribute the result to some mix of national conditions, local decisions, and long-term change. At City Hall, Fort Worth&#39;s <strong>nonpartisan</strong>, <strong>council-manager</strong> government is run day to day by an appointed <strong>city manager</strong> and faces an <strong>open-seat</strong> mayoral election in May 2027. Fort Worth ISD has been under a <strong>state takeover</strong> since 2025, a case that sets local democratic control against state accountability. Beneath all of it sits <strong>civil society</strong>: groups that often begin online, build <strong>social capital</strong> in person, and end up delivering groceries, filling meeting rooms, and running candidates, on the right as well as the left. The county&#39;s party organizations show the same thing from the inside: volunteer <strong>precinct chairs</strong> choose and can remove a <strong>county chair</strong>, and a <strong>primary electorate</strong> far smaller than the November one picks the nominees. Throughout, the aim is to describe what happened and lay out the competing arguments, not to tell you which side is right.</p>
 
                 <h3>&#128273; Key Terms</h3>
                 <div class="info-box">
@@ -2120,6 +2206,12 @@
                     <dd style="margin:0.1rem 0 0 1rem;">The appointed chief executive of a council-manager city, hired and fired by the council.</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">Open seat</dt>
                     <dd style="margin:0.1rem 0 0 1rem;">A race with no incumbent running.</dd>
+                    <dt style="font-weight:700; margin-top:0.6rem;">County chair</dt>
+                    <dd style="margin:0.1rem 0 0 1rem;">The leader of a political party in a county, elected in the party primary every two years; a mid-term vacancy is filled by the precinct chairs.</dd>
+                    <dt style="font-weight:700; margin-top:0.6rem;">Precinct chair</dt>
+                    <dd style="margin:0.1rem 0 0 1rem;">A volunteer party officer elected from a voting precinct in the primary; precinct chairs and the county chair form the county executive committee.</dd>
+                    <dt style="font-weight:700; margin-top:0.6rem;">Primary electorate</dt>
+                    <dd style="margin:0.1rem 0 0 1rem;">The voters who take part in a party&#39;s primary or runoff, a much smaller and more committed group than the voters in a November general election.</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">State takeover</dt>
                     <dd style="margin:0.1rem 0 0 1rem;">Replacement of a school district&#39;s elected trustees by a state-appointed board, triggered under Texas law by five consecutive failing ratings at a campus.</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">Board of managers</dt>
@@ -2128,6 +2220,8 @@
                     <dd style="margin:0.1rem 0 0 1rem;">The voluntary associations that stand between individuals and government.</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">Social capital</dt>
                     <dd style="margin:0.1rem 0 0 1rem;">Networks of trust and reciprocity built through shared activity, associated with higher civic participation.</dd>
+                    <dt style="font-weight:700; margin-top:0.6rem;">Bonding and bridging social capital</dt>
+                    <dd style="margin:0.1rem 0 0 1rem;">Putnam&#39;s distinction between ties among people who are alike (bonding) and ties across lines of difference (bridging).</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">Mutual aid</dt>
                     <dd style="margin:0.1rem 0 0 1rem;">Members of a community directly pooling resources to meet one another&#39;s needs.</dd>
                     <dt style="font-weight:700; margin-top:0.6rem;">501(c)(3) / 501(c)(4)</dt>
@@ -2182,13 +2276,23 @@
                     <p style="margin:0.4rem 0 0;"><strong>Answer:</strong> A governor can replace the education commissioner (a permanent appointee needs two-thirds Senate confirmation), and a commissioner can replace board managers. Changing the five-failing-ratings trigger requires a new law.</p>
                 </details>
                 <details style="margin:0.4rem 0; padding:0.5rem 0.85rem; background:#eef3f8; border-radius:6px;">
-                    <summary style="cursor:pointer; font-weight:600;">12. How does an online group become a real-life civic force?</summary>
+                    <summary style="cursor:pointer; font-weight:600;">12. Who chooses a county party chair, and who can remove one?</summary>
+                    <p style="margin:0.4rem 0 0;"><strong>Answer:</strong> Primary voters elect the chair every two years, and precinct chairs fill a vacancy, as they did when they chose Bo French in 2023. Removal is up to the precinct chairs or the state party&#39;s executive committee; elected officials such as the lieutenant governor have no authority over a county chair.</p>
+                </details>
+                <details style="margin:0.4rem 0; padding:0.5rem 0.85rem; background:#eef3f8; border-radius:6px;">
+                    <summary style="cursor:pointer; font-weight:600;">13. What do the Fort Worth Weird Moms and True Texas Project have in common, and how do they differ?</summary>
+                    <p style="margin:0.4rem 0 0;"><strong>Answer:</strong> Both were started by a parent with no political background, keep the cost of joining low, meet regularly in person, and grew into organizations that candidates and officials seek out. Their goals are opposed: one describes itself as left-leaning and centers on mutual aid, the other is a conservative group focused on Republican primaries.</p>
+                </details>
+                <details style="margin:0.4rem 0; padding:0.5rem 0.85rem; background:#eef3f8; border-radius:6px;">
+                    <summary style="cursor:pointer; font-weight:600;">14. How does an online group become a real-life civic force?</summary>
                     <p style="margin:0.4rem 0 0;"><strong>Answer:</strong> Easy entry brings people in; in-person events turn weak ties into strong ones; volunteers gain organizing skills; and when a trigger arrives the existing network can act quickly.</p>
                 </details>
 
                 <h3>&#129300; Critical-Thinking Questions</h3>
                 <p>These open-ended questions have no single correct answer; use them for discussion or writing.</p>
                 <ul>
+                    <li style="margin:0.35rem 0;">Bo French won a Republican runoff with about 664,000 votes and lost the general election in which more than nine million people voted. What does that suggest about who chooses the candidates on a November ballot? Would higher primary turnout change the kind of candidates parties nominate?</li>
+                    <li style="margin:0.35rem 0;">A city-owned venue canceled a conference whose agenda many residents found offensive, then was ordered to reinstate it. Was the city right? Would your answer change if the group were one you agreed with?</li>
                     <li style="margin:0.35rem 0;">A county judge who cut taxes as promised was also the one who presided over removals of speakers and reductions in voting sites. How should voters weigh policy results against the way power is exercised?</li>
                     <li style="margin:0.35rem 0;">The officials who redrew Tarrant County&#39;s precinct lines said openly that the goal was partisan advantage, and that candor helped the map survive in court. Is candor about that purpose better or worse than the alternative? Should mid-decade redistricting be allowed at the local level?</li>
                     <li style="margin:0.35rem 0;">Countywide vote centers let anyone vote anywhere. Does that justify having fewer polling places? What data would you need to decide where sites should go?</li>
@@ -2229,6 +2333,18 @@
                     <li style="margin:0.35rem 0;">&ldquo;Fort Worth ISD superintendent and state takeover.&rdquo; Fort Worth Report / <em>The Texas Tribune</em>, March 24, 2026. <a href="https://www.texastribune.org/2026/03/24/texas-fort-worth-isd-superintendent-takeover/" target="_blank" rel="noopener">texastribune.org</a></li>
                     <li style="margin:0.35rem 0;">Jacob Sanchez, &ldquo;Fort Worth ISD board weighs superintendent goals and limits.&rdquo; Fort Worth Report / <em>The Texas Tribune</em>, Oct. 1, 2026. <a href="https://www.texastribune.org/2026/10/01/fort-worth-isd-school-superintendent-takeover-limits-goals/" target="_blank" rel="noopener">texastribune.org</a></li>
                     <li style="margin:0.35rem 0;">Megan Menchaca, &ldquo;State-appointed managers in Texas takeover school districts brace for imminent removal.&rdquo; <em>The Texas Tribune</em>, Nov. 6, 2026. <a href="https://www.texastribune.org/2026/11/06/texas-school-takeovers-board-managers-gina-hinojosa/" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Bo French tapped as next Tarrant County GOP leader.&rdquo; <em>Fort Worth Report</em>, Oct. 24, 2023. <a href="https://fortworthreport.org/2023/10/24/bo-french-tapped-as-next-tarrant-county-gop-leader/" target="_blank" rel="noopener">fortworthreport.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Colleagues condemn Tarrant County GOP leader for repeated use of slurs.&rdquo; <em>The Texas Tribune</em>, Oct. 31, 2024. <a href="https://www.texastribune.org/2024/10/31/texas-tarrant-county-republican-chair-social-media-bo-french" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Tarrant GOP chair doubles down after social media backlash as officials fall silent.&rdquo; KERA News, July 24, 2025. <a href="https://www.keranews.org/government/2025-07-24/tarrant-gop-chair-doubles-down-after-social-media-backlash-as-officials-fall-silent" target="_blank" rel="noopener">keranews.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Tarrant County GOP Chair Bo French announces run for Texas Railroad Commission.&rdquo; <em>The Texas Tribune</em>, Nov. 12, 2025. <a href="https://www.texastribune.org/2025/11/12/bo-french-texas-railroad-commission-republican-primary-2026/" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Former Tarrant GOP chairman Bo French wins primary runoff for state office.&rdquo; KERA News / Fort Worth Report, May 27, 2026. <a href="https://www.keranews.org/elections-2026/2026-05-27/former-tarrant-gop-chairman-bo-french-wins-primary-runoff-for-state-office" target="_blank" rel="noopener">keranews.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;John Cornyn says he won&#39;t vote for Bo French as backlash to racist post rises.&rdquo; <em>The Texas Tribune</em>, Sept. 17, 2026. <a href="https://www.texastribune.org/2026/09/17/john-cornyn-bo-french-texas-railroad-commission-racist-post/" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Jon Rosenthal wins Texas Railroad Commission race.&rdquo; <em>The Texas Tribune</em>, Nov. 3, 2026. <a href="https://www.texastribune.org/2026/11/03/texas-jon-rosenthal-bo-french-railroad-commission-elections-2026/" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">Tarrant County Elections Administration, official cumulative results, Nov. 3, 2026 general election (canvassed Nov. 17, 2026). <a href="https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/reports/cumulative.pdf" target="_blank" rel="noopener">tarrantcountytx.gov</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;In North Texas, McCarty and Tea Party Flourish.&rdquo; <em>The Texas Tribune</em>, Sept. 26, 2015. <a href="https://www.texastribune.org/2015/09/26/mccarty-helm-ne-tarrant-tea-party-flexes-its-muscl" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">Robert Downen, reports on the True Texas Project conference at the Fort Worth Botanic Garden. <em>The Texas Tribune</em>, June 12&ndash;14, 2024. <a href="https://www.texastribune.org/2024/06/13/true-texas-project-christian-nationalism" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">Cecilia Lenzen, &ldquo;Tarrant County judge to conservatives: &lsquo;We are sounding the alarm&rsquo; against switch to blue.&rdquo; Fort Worth Report / KERA News, Sept. 16, 2026. <a href="https://www.keranews.org/politics/2026-09-16/tarrant-county-judge-to-conservatives-we-are-sounding-the-alarm-against-switch-to-blue" target="_blank" rel="noopener">keranews.org</a></li>
+                    <li style="margin:0.35rem 0;">True Texas Project, event listing for the Sept. 14, 2026 Tarrant County meeting. <a href="https://truetexasproject.com/event/tarrant-county-ohare-sorrells/" target="_blank" rel="noopener">truetexasproject.com</a></li>
                     <li style="margin:0.35rem 0;">Fort Worth Weird Moms, organization website. <a href="https://www.fwwmc.org/" target="_blank" rel="noopener">fwwmc.org</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;Sold-out Weird Mom Prom raises $7,277.60 for Fort Worth Weird Moms.&rdquo; <em>Fort Worth Report</em>, Sept. 29, 2026. <a href="https://fortworthreport.org/2026/09/29/sold-out-weird-mom-prom-raises-7277-60-for-fort-worth-weird-moms/" target="_blank" rel="noopener">fortworthreport.org</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;Fort Worth Weird Moms nonprofit brings Thanksgiving meals to families in need.&rdquo; <em>Fort Worth Report</em>, Nov. 24, 2026. <a href="https://fortworthreport.org/2026/11/24/fort-worth-weird-moms-nonprofit-brings-thanksgiving-meals-to-families-in-need/" target="_blank" rel="noopener">fortworthreport.org</a></li>
@@ -2302,10 +2418,10 @@
                                 <tr><td>3</td><td>Drawing the Lines: The 2025 Precinct Redistricting</td><td id="status3">&#10060;</td><td id="points3">0/220</td><td id="time3">--:--</td></tr>
                                 <tr><td>4</td><td>Where You Vote: Polling Places and Election Administration</td><td id="status4">&#10060;</td><td id="points4">0/220</td><td id="time4">--:--</td></tr>
                                 <tr><td>5</td><td>A Special Election Surprise: Senate District 9</td><td id="status5">&#10060;</td><td id="points5">0/205</td><td id="time5">--:--</td></tr>
-                                <tr><td>6</td><td>November 2026: The County Changes Hands</td><td id="status6">&#10060;</td><td id="points6">0/205</td><td id="time6">--:--</td></tr>
+                                <tr><td>6</td><td>November 2026: The County Changes Hands</td><td id="status6">&#10060;</td><td id="points6">0/220</td><td id="time6">--:--</td></tr>
                                 <tr><td>7</td><td>City Hall: The Mayor, the Manager, and an Open Race</td><td id="status7">&#10060;</td><td id="points7">0/235</td><td id="time7">--:--</td></tr>
                                 <tr><td>8</td><td>Who Runs the Schools? The Fort Worth ISD Takeover</td><td id="status8">&#10060;</td><td id="points8">0/220</td><td id="time8">--:--</td></tr>
-                                <tr><td>9</td><td>Civil Society: From Online Groups to Real-Life Action</td><td id="status9">&#10060;</td><td id="points9">0/235</td><td id="time9">--:--</td></tr>
+                                <tr><td>9</td><td>Civil Society: From Online Groups to Real-Life Action</td><td id="status9">&#10060;</td><td id="points9">0/250</td><td id="time9">--:--</td></tr>
                                 <tr><td>10</td><td>Your Turn: Taking Part in Tarrant County</td><td id="status10">&#10060;</td><td id="points10">0/155</td><td id="time10">--:--</td></tr>
                             </tbody>
                         </table>
@@ -2352,10 +2468,10 @@
                 3: { earned: 0, max: 220 },
                 4: { earned: 0, max: 220 },
                 5: { earned: 0, max: 205 },
-                6: { earned: 0, max: 205 },
+                6: { earned: 0, max: 220 },
                 7: { earned: 0, max: 235 },
                 8: { earned: 0, max: 220 },
-                9: { earned: 0, max: 235 },
+                9: { earned: 0, max: 250 },
                 10: { earned: 0, max: 155 }
             },
             moduleStartTime: Date.now(),
@@ -2376,10 +2492,10 @@
             '3': { cards: ['card3-1','card3-2','card3-3'], questions: ['q3-1','q3-2'], minSeconds: 240 },
             '4': { cards: ['card4-1','card4-2','card4-3'], questions: ['q4-1','q4-2'], minSeconds: 240 },
             '5': { cards: ['card5-1','card5-2'], questions: ['q5-1','q5-2'], minSeconds: 240 },
-            '6': { cards: ['card6-1','card6-2'], questions: ['q6-1','q6-2'], minSeconds: 240 },
+            '6': { cards: ['card6-1','card6-2','card6-3'], questions: ['q6-1','q6-2'], minSeconds: 240 },
             '7': { cards: ['card7-1','card7-2','card7-4','card7-3'], questions: ['q7-1','q7-2'], minSeconds: 240 },
             '8': { cards: ['card8-1','card8-2','card8-3'], questions: ['q8-1','q8-2'], minSeconds: 240 },
-            '9': { cards: ['card9-1','card9-2','card9-3','card9-4'], questions: ['q9-1','q9-2'], minSeconds: 240 },
+            '9': { cards: ['card9-1','card9-2','card9-5','card9-3','card9-4'], questions: ['q9-1','q9-2'], minSeconds: 240 },
             '10': { cards: ['card10-1','card10-2'], questions: ['q10-1'], minSeconds: 232 }
         };
                 const REFLECTION_POINTS = 25;

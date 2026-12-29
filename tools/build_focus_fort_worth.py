@@ -106,6 +106,52 @@ def flock_roster(intro, lines):
             '                    </div>\n                </div>\n')
 
 
+GUIDES_CSS = """
+        .guides-box { background:#ffffff; border-radius:15px; border-left:6px solid #b8860b; box-shadow:0 4px 20px rgba(0,0,0,0.08); margin-bottom:2rem; }
+        .guides-box summary { cursor:pointer; padding:1.1rem 1.5rem; display:flex; align-items:center; gap:1rem; flex-wrap:wrap; list-style:none; }
+        .guides-box summary::-webkit-details-marker { display:none; }
+        .guides-box summary::after { content:"+"; margin-left:auto; font-size:1.8rem; line-height:1; font-weight:700; color:#00406e; }
+        .guides-box[open] summary::after { content:"\\2212"; }
+        .guides-box summary:focus-visible { outline:3px solid #b8860b; outline-offset:3px; border-radius:12px; }
+        .guides-faces { display:flex; align-items:flex-end; flex-shrink:0; }
+        .guides-faces img.stew { width:64px; height:64px; border-radius:50%; border:2px solid #005a87; }
+        .guides-faces img.bird { width:52px; height:auto; margin-left:-10px; }
+        .guides-title { flex:1 1 240px; min-width:0; }
+        .guides-title b { display:block; font-size:1.2rem; color:#002b5c; }
+        .guides-title span { font-size:0.92rem; color:#555555; }
+        .guides-body { padding:0 1.5rem 1.5rem; }
+        .guides-body h4 { color:#002b5c; margin:1.25rem 0 0.5rem; }
+        .guides-flock { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1rem; }
+        .guides-flock > div { flex:1 1 118px; max-width:190px; text-align:center; font-size:0.88rem; }
+        .guides-flock img { width:96px; height:auto; }
+        .guides-flock b { display:block; font-size:1rem; }
+"""
+
+
+def guides_box(g):
+    cells = "".join(
+        '                        <div>\n'
+        f'                            <img src="images/pigeon_{FLOCK[n][0]}.webp" alt="{n}, {FLOCK[n][2]}" width="96" loading="lazy">\n'
+        f'                            <b>{n}</b>\n'
+        f'                            {FLOCK[n][1]}. {line}\n'
+        '                        </div>\n' for n, line in g["lines"])
+    return ('            <details class="guides-box">\n'
+            '                <summary>\n'
+            f'                    <span class="guides-faces"><img class="stew" src="{STEW_IMG}" alt=""><img class="bird" src="images/pigeon_ma_ferguson.webp" alt=""><img class="bird" src="images/pigeon_roberta.webp" alt=""></span>\n'
+            '                    <span class="guides-title"><b>Meet your guides: Ol&#39; Stew and the Pigeon Post</b>'
+            '<span>A retired professor and eleven messenger pigeons cover this county for you. Open this box to meet them. Optional, but they would like you to visit.</span></span>\n'
+            '                </summary>\n'
+            '                <div class="guides-body">\n'
+            '                    <div style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
+            f'                        <img src="{STEW_IMG}" alt="Ol&#39; Stew, a line drawing of a man in a cowboy hat" width="96" height="96" style="width:96px; height:96px; border-radius:50%; border:2px solid #005a87; flex-shrink:0;">\n'
+            f'                        <div style="flex:1 1 260px; min-width:0;"><h4 style="margin-top:0;">Ol&#39; Stew, your guide</h4><p>{g["bio"]}</p></div>\n'
+            '                    </div>\n'
+            f'                    <h4>&#128330;&#65039; The Pigeon Post newsroom</h4>\n                    <p>{g["intro"]}</p>\n'
+            f'                    <div class="guides-flock">\n{cells}                    </div>\n'
+            f'                    <p style="margin-top:1.25rem; font-style:italic; text-align:center;">{g["foot"]}</p>\n'
+            '                </div>\n            </details>\n\n')
+
+
 def gamebox(title, text, url):
     return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
             f'                    <img src="{STEW_IMG}" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">\n'
@@ -230,6 +276,8 @@ c = rep1("<p>Enter your name to begin your journey through the Texas bureaucracy
          "<p>Enter your name to begin your journey through Fort Worth and Tarrant County politics:</p>", c)
 c = rep1("Your journey through the Texas bureaucracy and Sunset review begins now!",
          "Your journey through Fort Worth and Tarrant County politics begins now!", c)
+c = rep1('            <div class="name-input-section">', guides_box(guides) + '            <div class="name-input-section">', c)
+c = rep1("</head>", "    <style>" + GUIDES_CSS + "    </style>\n</head>", c)
 g = re.search(r'(<div class="section-grid">\n)(.*?)(\n\s*</div>\s*\n\s*<div style="text-align: center; margin-top: 2rem;">)', c, flags=re.S)
 if not g:
     sys.exit("grid not found")
