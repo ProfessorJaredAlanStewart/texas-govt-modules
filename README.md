@@ -30,7 +30,7 @@ Each chapter is a self-contained HTML file with no external dependencies (other 
 
 ### Special trek and the 2026 election update
 
-**Focus on Fort Worth: Local Politics in Tarrant County** is an optional eight-section trek (1,405 points) that applies the course to Tarrant County, Fort Worth City Hall, Fort Worth ISD, and local civic groups. It works exactly like a chapter and is linked from the course index under "Special Trek." See [ELECTION-2026-UPDATE.md](ELECTION-2026-UPDATE.md) for what changed across the chapters after the November 2026 election, the sources used, and a short list of items to re-verify in early 2027.
+**Focus on Fort Worth: Local Politics in Tarrant County** is an optional ten-section trek (2,085 points, about 90 minutes), guided by Ol' Stew, that applies the course to Tarrant County, Fort Worth City Hall, Fort Worth ISD, and local civic groups. It works exactly like a chapter and is linked from the course index under "Special Trek." See [ELECTION-2026-UPDATE.md](ELECTION-2026-UPDATE.md) for what changed across the chapters after the November 2026 election, the sources used, and a short list of items to re-verify in early 2027.
 
 ### Verifying a student's completion report
 
