@@ -84,8 +84,9 @@ Maverick Activities Center), `fw_sd9_map`, `fw_city_hall`,
 `fw_voting_rights_rally`, `fw_tcc_trinity_river`. Still on stock images:
 `fw_precinct_maps`, `fw_courthouse`, `fw_fwisd`. Photographer credits for the
 news photos read "Used with permission"; replace with the named credit each
-outlet asked for. Two supplied portraits are not yet placed because the
-subjects need to be confirmed.
+outlet asked for. Also added: `fw_ohare` (Section 2) and `fw_licata`
+(Section 8). The date and place of `fw_voting_rights_rally` are unknown, so
+its caption stays generic.
 
 | Slot filename | What to find | Where to look |
 |---|---|---|
