@@ -57,7 +57,7 @@ an "Ol' Stew says" box. Section 7 links to the Texas City Manager simulation
 as an optional, unscored exercise.
 
 The Pigeon Post flock from the same simulation also appears: a "Meet the
-Flock" roster in Section 1 and twelve short dispatches, one or two per section,
+Flock" roster in Section 1 and eleven short dispatches, one or two per section,
 each by the pigeon whose beat fits (Roberta on meeting rules, Scout on district
 lines, Fred on polling-place distance, Penny on campaign money, and so on).
 Every dispatch carries a sourced fact; the jokes are about process and
