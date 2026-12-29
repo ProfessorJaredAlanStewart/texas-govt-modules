@@ -155,10 +155,10 @@ carry about which party stood where.
   k.timeline(s, 1.95, [
     ["1952", "Shivercrats", "Democratic Governor Allan Shivers backs Republican Eisenhower. Conservative Texas Democrats begin voting Republican for president while staying Democratic locally."],
     ["1960s", "National divergence", "The national Democratic Party embraces civil rights legislation. Conservative white southern voters begin reconsidering their party attachment."],
-    ["1978 to 1998", "Statewide breakthrough", "Bill Clements wins the governorship in 1978, the first Republican since Reconstruction. George W. Bush wins in 1994, the last year any Democrat wins a statewide office; in 1998 Republicans sweep every statewide race, and after the 2002 election they control the governorship and both chambers."],
+    ["1978 to 1998", "Statewide breakthrough", "Bill Clements wins the governorship in 1978, the first Republican since Reconstruction. George W. Bush wins in 1994, the last Democratic statewide wins until 2026; in 1998 Republicans sweep every statewide race, and after the 2002 election they control the governorship and both chambers."],
   ], 2.7);
   k.defBox(s, M, 4.95, W - M * 2, 2.0, "The distinction that matters",
-    "Most Texans did not change their political beliefs. The parties changed what they stood for nationally, and voters re-sorted to match. A conservative Texan in 1950 and a conservative Texan in 2000 may hold similar views while wearing different labels. Political scientists call this realignment: a durable shift in which groups attach to which party, rather than a change in what those groups believe.");
+    "Most Texans did not change their political beliefs. The parties changed what they stood for nationally, and voters re-sorted to match. A conservative Texan in 1950 and a conservative Texan in 2000 may hold similar views while wearing different labels. Political scientists call this realignment: a durable shift in which groups attach to which party, rather than a change in what those groups believe. In 2026 Democrats won the statewide ballot and the Texas House while Republicans kept the Senate. One election cannot show whether that is a new re-sorting or a single swing.");
   N(s, `
 TIMING: 7 minutes. The central argument of the chapter.
 
@@ -397,7 +397,7 @@ rules rather than guess.
 /* 13 */
 {
   const s = k.discussion("Pause and think", "Parties, competition, and choice", [
-    "Texas has been dominated by one party for nearly all of its modern history, first Democrats and now Republicans. Does one-party dominance harm democracy, or does the real competition simply move inside the dominant party's primary?",
+    "Texas has been dominated by one party for nearly all of its modern history, first Democrats and then Republicans, a pattern the 2026 election interrupted. Does one-party dominance harm democracy, or does the real competition simply move inside the dominant party's primary?",
     "Winner take all rules, not voter preference, are the main reason third parties fail. Should Texas consider proportional or ranked systems, and what would be lost?",
     "Party platforms are written by ordinary members at precinct conventions almost nobody attends. Is that a democratic strength or a weakness?",
   ]);

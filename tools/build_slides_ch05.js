@@ -283,9 +283,11 @@ A GOOD QUESTION: "Is it a problem that so much depends on personality rather tha
 structure?" There is no clean answer. A system that depends on skill rewards
 skill; it also produces inconsistent governance.
 
-Since 1994 Texas has had three governors, all Republicans: Bush, Perry, and
+From 1995 to 2027 Texas had three governors, all Republicans: Bush, Perry, and
 Abbott. Perry's long tenure is the clearest illustration of appointment power
-compounding over time.
+compounding over time. Democrat Gina Hinojosa, elected in November 2026, takes
+office in January 2027 and inherits boards filled by her predecessor, a live
+test of how slowly appointment power changes hands.
   `);
 }
 

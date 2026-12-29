@@ -28,6 +28,10 @@ Each chapter is a self-contained HTML file with no external dependencies (other 
 | Hosting | GitHub Pages + Canvas LMS |
 | Offline support | Yes, via `localStorage` resume |
 
+### Special trek and the 2026 election update
+
+**Focus on Fort Worth: Local Politics in Tarrant County** is an optional eight-section trek (1,405 points) that applies the course to Tarrant County, Fort Worth City Hall, Fort Worth ISD, and local civic groups. It works exactly like a chapter and is linked from the course index under "Special Trek." See [ELECTION-2026-UPDATE.md](ELECTION-2026-UPDATE.md) for what changed across the chapters after the November 2026 election, the sources used, and a short list of items to re-verify in early 2027.
+
 ### Verifying a student's completion report
 
 Every PDF a student submits carries a **tamper-evident integrity code** — an 8-character hex hash of `name | date | score | chapter title`. Editing any of those four fields after the PDF is generated breaks the hash.

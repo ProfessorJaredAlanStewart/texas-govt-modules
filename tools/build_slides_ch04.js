@@ -71,8 +71,8 @@ Objective 3 is the mechanical one students most often see on exams.
   const s = k.slide("Two chambers, two very different leaders", "Structure");
   const cw = (W - M * 2 - 0.4) / 2;
   const chambers = [
-    ["TEXAS HOUSE", "150 members", "2 year terms", "Led by the Speaker, elected by the members themselves", "Currently Dustin Burrows of Lubbock", C.INK],
-    ["TEXAS SENATE", "31 members", "4 year terms", "Presided over by the Lieutenant Governor, elected statewide by voters", "Currently Dan Patrick", C.TEAL],
+    ["TEXAS HOUSE", "150 members", "2 year terms", "Led by the Speaker, elected by the members themselves", "Chosen when each session opens; the House elects its Speaker for 2027 on January 12", C.INK],
+    ["TEXAS SENATE", "31 members", "4 year terms", "Presided over by the Lieutenant Governor, elected statewide by voters", "Vikki Goodwin, elected November 2026", C.TEAL],
   ];
   chambers.forEach(([t, size, term, lead, who, col], i) => {
     const x = M + i * (cw + 0.4);
@@ -270,8 +270,8 @@ walk its actual history. Students are surprised how visible the record is.
     x: 5.6, y: 3.3, w: W - M - 5.6, h: 1.3, isTextBox: true, margin: 0,
     fontFace: B, fontSize: 12.5, lineSpacing: 17, valign: "top",
   });
-  k.defBox(s, M, 4.7, W - M * 2, 1.9, "The 89th Legislature, 2025",
-    "House: 88 Republicans and 62 Democrats. Senate: 20 Republicans and 11 Democrats at the start of the session; a Democrat flipped Senate District 9 in a January 2026 special election, and one Senate seat was vacant as of fall 2026. Women hold 61 of the 181 seats, about 34 percent, up from 27 percent four years earlier. The average age is about 55. The body remains less demographically representative than the state it governs, though the gap has narrowed.");
+  k.defBox(s, M, 4.7, W - M * 2, 1.9, "From the 89th Legislature to the 90th",
+    "The 89th Legislature (2025) had 88 Republicans and 62 Democrats in the House and 20 Republicans and 11 Democrats in the Senate. The November 2026 election produced a Democratic House majority, about 83 to 67, and a 19 to 12 Republican Senate: divided control for the first time since 2003. Verify exact House counts, which shift with recounts and vacancies. In the 89th, women held 61 of the 181 seats, about 34 percent, up from 27 percent four years earlier. The average age is about 55. The body remains less demographically representative than the state it governs, though the gap has narrowed.");
   N(s, `
 TIMING: 6 minutes.
 
