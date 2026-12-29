@@ -45,8 +45,10 @@ def figure(slot, fallback, alt, cap, credit=None):
         if os.path.exists(os.path.join("images", slot + ext)):
             src = slot + ext
             break
-    if credit is None:
-        credit = "Source: Wikimedia Commons / Public Domain" if src == fallback else "Image credit: see Sources on the Review page"
+    if src is None:
+        return ""
+    if credit is None or src == fallback:
+        credit = "Source: Wikimedia Commons / Public Domain" if src == fallback else "Used with permission"
     return (f'                <figure class="chapter-image">\n'
             f'                    <img src="images/{src}" alt="{alt}" loading="lazy">\n'
             f'                    <figcaption>{cap}\n'

@@ -35,7 +35,7 @@ The exact replacements are in `tools/election_2026_update.py`.
 
 File: `Focus on Fort Worth (Trailblazer Trek).html`, built by
 `tools/build_focus_fort_worth.py` from the Chapter 18 platform, with the prose
-in `tools/focus_fort_worth_content.py`. Ten sections, 2,070 points, roughly
+in `tools/focus_fort_worth_content.py`. Ten sections, 2,085 points, roughly
 90 minutes. Same resume, integrity-code, and completion-report behavior as a
 chapter. Linked from the index under "Special Trek" and from Chapters 7 and 8,
 and listed in the integrity verifier's manual-fallback list.
@@ -75,6 +75,17 @@ People who were removed or arrested at meetings are described but not named.
 `figure()` looks for `images/<slot>.jpg|.jpeg|.png|.webp`. Drop a file in with
 the slot name, rerun the builder, and it replaces the stock image. Until then
 each slot falls back to an image already in the repo.
+
+**Added December 29, 2026 (cleared by College Legal):** `fw_skyline`
+(Stockyards entrance), `fw_stockyards_postcard`, `fw_commissioners_court`
+(Aug. 4, 2026 removal), `fw_free_speech_sign`, `fw_polling_place` (UTA
+Maverick Activities Center), `fw_sd9_map`, `fw_city_hall`,
+`fw_council_districts`, `fw_weird_moms_rehmet`, `fw_weird_moms_groceries`,
+`fw_voting_rights_rally`, `fw_tcc_trinity_river`. Still on stock images:
+`fw_precinct_maps`, `fw_courthouse`, `fw_fwisd`. Photographer credits for the
+news photos read "Used with permission"; replace with the named credit each
+outlet asked for. Two supplied portraits are not yet placed because the
+subjects need to be confirmed.
 
 | Slot filename | What to find | Where to look |
 |---|---|---|
