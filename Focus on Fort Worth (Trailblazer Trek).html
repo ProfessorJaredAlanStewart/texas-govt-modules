@@ -950,6 +950,10 @@
                 </div>
             </details>
 
+            <div id="federalNote" hidden style="background:#eef3f8; border-left:5px solid #002b5c; border-radius:10px; padding:1rem 1.25rem; margin-bottom:2rem;">
+                <strong>&#127482;&#127480; Federal Government students:</strong> welcome. This trek was written for the Texas Government course, so when it mentions a chapter by number (for example, &ldquo;Chapter 10&rdquo;) it means a chapter of the Texas Government Trailblazer Trek. You do not need those chapters. Every idea you need is explained here. Watch for the ideas you already know from your own course: the First Amendment at public meetings, gerrymandering and <em>Rucho v. Common Cause</em>, voting access, midterm elections, and federalism. Submit your Completion Report the way your instructor directs.
+            </div>
+
             <div class="name-input-section">
                 <h3 style="text-align: center;">🎓 Welcome, Trailblazer!</h3>
                 <p>Enter your name to begin your journey through Fort Worth and Tarrant County politics:</p>
@@ -4031,8 +4035,8 @@
         if (!el || !window.fetch) return;
         try {
             fetch('index.html', { method: 'HEAD' })
-                .then(function (r) { if (!r || !r.ok) { el.hidden = true; } })
-                .catch(function () { el.hidden = true; });
+                .then(function (r) { if ((!r || !r.ok) && !el.getAttribute('data-federal')) { el.hidden = true; } })
+                .catch(function () { if (!el.getAttribute('data-federal')) el.hidden = true; });
         } catch (e) { /* leave visible */ }
     })();
     </script>
@@ -4317,6 +4321,28 @@ input:focus-visible {
     }
     function place() { document.body.insertBefore(bar, document.body.firstChild); }
     if (document.body) { place(); } else { document.addEventListener('DOMContentLoaded', place); }
+})();
+</script>
+<script>
+/* Federal Government students arrive from the Federal index with ?from=federal.
+   Point the back link at that index, drop "Texas Government" from the visible
+   headers, and show a short note. document.title is left alone because the
+   integrity code is derived from it. */
+(function () {
+    var FED = "https://professorjaredalanstewart.github.io/tcc-govt-modules/";
+    var from = null;
+    try {
+        from = new URLSearchParams(location.search).get("from");
+        if (from === "federal" || from === "texas") { sessionStorage.setItem("ffwFrom", from); }
+        else { from = sessionStorage.getItem("ffwFrom"); }
+    } catch (e) { /* storage blocked: fall back to the URL only */ }
+    if (from !== "federal") return;
+    var back = document.getElementById("backToList");
+    if (back) { back.href = FED; back.innerHTML = "&#8592; Federal Trek"; back.hidden = false; back.setAttribute("data-federal", "1"); }
+    var els = document.querySelectorAll(".hdr-full, .hdr-short, .report-header-bar h1");
+    for (var i = 0; i < els.length; i++) { els[i].innerHTML = els[i].innerHTML.replace("Texas Government Trailblazer Trek", "Trailblazer Trek"); }
+    var note = document.getElementById("federalNote");
+    if (note) { note.hidden = false; }
 })();
 </script>
 </body>

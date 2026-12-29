@@ -81,6 +81,13 @@ Botanic Garden conference as a First Amendment question, and its September
 photos carry a "photographer credit pending" line until the credits and
 clearance are confirmed. People in the meeting photo are not named.
 
+**Shared with the Federal trek.** The Federal index links to this same file
+with `?from=federal`. In that mode the back link returns to the Federal index,
+the visible headers drop "Texas Government," and a short note explains that
+chapter numbers refer to the Texas trek. The page title, and so the integrity
+code, is unchanged. The verifier's manual list now also includes Chapters
+16 to 18, which had been missing.
+
 It is not counted as a numbered chapter, has no test-bank items, no lecture
 deck, and no ALIGNMENT.md row yet.
 
