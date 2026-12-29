@@ -838,6 +838,9 @@
         .guides-flock > div { flex:1 1 118px; max-width:190px; text-align:center; font-size:0.88rem; }
         .guides-flock img { width:96px; height:auto; }
         .guides-flock b { display:block; font-size:1rem; }
+        /* No single word alone on the last line of a title or hero line */
+        h1, h2, h3, .hero-section p { text-wrap:balance; }
+        .guides-title, .welcome-section p { text-wrap:pretty; }
     </style>
 </head>
 <body>
