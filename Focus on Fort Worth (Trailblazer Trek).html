@@ -827,8 +827,7 @@
         .guides-box[open] summary::after { content:"\2212"; }
         .guides-box summary:focus-visible { outline:3px solid #b8860b; outline-offset:3px; border-radius:12px; }
         .guides-faces { display:flex; align-items:flex-end; flex-shrink:0; }
-        .guides-faces img.stew { height:92px; width:auto; }
-        @media (max-width:600px) { .hero-section h2 img.hero-stew { display:block; margin:0 auto 0.2em !important; } }
+        .guides-faces img.stew { width:64px; height:64px; border-radius:50%; border:2px solid #005a87; }
         .guides-faces img.bird { width:52px; height:auto; margin-left:-10px; }
         .guides-title { flex:1 1 240px; min-width:0; }
         .guides-title b { display:block; font-size:1.2rem; color:#002b5c; }
@@ -839,16 +838,13 @@
         .guides-flock > div { flex:1 1 118px; max-width:190px; text-align:center; font-size:0.88rem; }
         .guides-flock img { width:96px; height:auto; }
         .guides-flock b { display:block; font-size:1rem; }
-        /* No single word alone on the last line of a title or hero line */
-        h1, h2, h3, .hero-section p { text-wrap:balance; }
-        .guides-title, .welcome-section p { text-wrap:pretty; }
     </style>
 </head>
 <body>
     <!-- Fixed Header -->
     <div class="header">
         <a href="index.html" class="back-to-list" id="backToList">&#8592; All Chapters</a>
-        <h1><span class="hdr-full"><img src="images/ol_stew_cactus.webp" alt="" style="height:2em; width:auto; vertical-align:middle; margin:-0.3em 0.35em -0.3em 0;">Tarrant County College Texas Government Trailblazer Trek: Focus on Fort Worth</span><span class="hdr-short"><img src="images/ol_stew_cactus.webp" alt="" style="height:2em; width:auto; vertical-align:middle; margin:-0.3em 0.35em -0.3em 0;">Texas Government Trailblazer Trek</span></h1>
+        <h1><span class="hdr-full"><img src="images/ol_stew_head.webp" alt="" style="height:1.5em; width:1.5em; border-radius:50%; vertical-align:middle; margin-right:0.35em;">Tarrant County College Texas Government Trailblazer Trek: Focus on Fort Worth</span><span class="hdr-short"><img src="images/ol_stew_head.webp" alt="" style="height:1.5em; width:1.5em; border-radius:50%; vertical-align:middle; margin-right:0.35em;">Texas Government Trailblazer Trek</span></h1>
         <div class="score-display">
             &#9201;&#65039; <span id="elapsedTime">0:00</span> |
             ⭐ Score: <span id="totalPoints">0</span> | 🎯 Level: <span id="currentLevel">Explorer</span>
@@ -863,7 +859,7 @@
         <!-- Home Page -->
         <div id="homePage" class="page active">
             <div class="hero-section">
-                <h2><img class="hero-stew" src="images/ol_stew_cactus.webp" alt="Ol&#39; Stew, your guide" style="height:2.8em; width:auto; vertical-align:middle; margin-right:0.4em; filter:drop-shadow(0 3px 5px rgba(0,0,0,0.35));">Focus on Fort Worth: Local Politics in Tarrant County</h2>
+                <h2><img src="images/ol_stew_head.webp" alt="Ol&#39; Stew, your guide" style="height:2.2em; width:2.2em; border-radius:50%; vertical-align:middle; margin-right:0.4em; border:2px solid #ffffff;">Focus on Fort Worth: Local Politics in Tarrant County</h2>
                 <p>A crash course in Fort Worth politics, with Ol&#39; Stew as your guide: the county, the city, the schools, and the neighbors who organize.</p>
                 <div class="stat-icons">
                     <div class="stat-icon">
@@ -883,7 +879,7 @@
 
             <details class="guides-box">
                 <summary>
-                    <span class="guides-faces"><img class="stew" src="images/ol_stew_cactus.webp" alt=""><img class="bird" src="images/pigeon_ma_ferguson.webp" alt=""><img class="bird" src="images/pigeon_roberta.webp" alt=""></span>
+                    <span class="guides-faces"><img class="stew" src="images/ol_stew_head.webp" alt=""><img class="bird" src="images/pigeon_ma_ferguson.webp" alt=""><img class="bird" src="images/pigeon_roberta.webp" alt=""></span>
                     <span class="guides-title"><b>Meet your guides: Ol&#39; Stew and the Pigeon Post</b><span>A retired professor and eleven messenger pigeons cover this county for you. Open this box to meet them. Optional, but they would like you to visit.</span></span>
                 </summary>
                 <div class="guides-body">
@@ -1194,8 +1190,8 @@
                     <div class="card-content">
                         <p><strong>+15 points!</strong> &#128483;&#65039; Where the fight started!</p>
                         <p>Under earlier county judges the court met weekly. Under O&#39;Hare it moved to every other week and then to once a month, which meant fewer chances for the public to speak.</p>
-                        <p>Enforcement of the rules for public comment also tightened. In July 2024 a pastor who spoke eight seconds past the three-minute limit was removed and barred from the building for a year by a sheriff&#39;s trespass warning; a former state legislator who approached the judge after the same meeting was barred as well. O&#39;Hare noted that trespass warnings are issued by the sheriff, not the court.</p>
-                        <p>In January 2025, amid arrests at consecutive meetings, the court adopted a written <strong>decorum policy</strong> on a 3&ndash;2 party-line vote. It prohibits clapping, cheering, and &lsquo;profane&rsquo; or &lsquo;impertinent&rsquo; remarks; requires speakers to sign up by 5 p.m. the day before; lets the county judge set the order of speakers and cut speaking time from three minutes to two or one when many people sign up; and caps bans at 180 days.</p>
+                        <p>Enforcement of the rules for public comment also tightened. In July 2024 a pastor who spoke eight seconds past the three-minute limit was removed and barred from the building for a year by a sheriff&#39;s trespass warning, which the sheriff lifted on appeal the following month; a former state legislator who approached the judge after the same meeting was barred as well. O&#39;Hare noted that trespass warnings are issued by the sheriff, not the court.</p>
+                        <p>In January 2025, amid arrests at consecutive meetings, the court adopted a written <strong>decorum policy</strong> on a 3&ndash;2 party-line vote. It prohibits clapping, cheering, and &lsquo;profane&rsquo; or &lsquo;impertinent&rsquo; remarks; requires speakers to sign up by 5 p.m. the day before; lets the county judge set the order of speakers and cut speaking time from three minutes to two or one when many people sign up; and caps bans at 180 days. A ban could be appealed, at first to the county&#39;s Sexually Oriented Business Board and, under the rules now posted, to its Civil Service Commission. A revision adopted 3&ndash;2 in February 2026 gave each speaker three minutes in total, no longer three per agenda item, and set the cuts at two minutes when 30 to 49 people sign up and one minute at 50 or more.</p>
                         <p>Removals and arrests continued. Among those removed or arrested in 2025 and 2026 were a university lecturer, a gun-rights activist who used profanity at the microphone, a pastor who objected to the no-clapping rule, a podcast host arrested a week after the meeting at which he swore, and, in August 2026, a former state representative who was carried out by deputies.</p>
                     </div>
                 </div>
@@ -1204,7 +1200,7 @@
                     <div style="flex:1 1 220px; min-width:0;">
                         <div style="font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700; color:#7a5c00;">&#128330;&#65039; Pigeon Post &middot; Filed from the rafters, commissioners court</div>
                         <div class="definition-term" style="margin-top:0.15rem;">Roberta <span style="font-weight:400; font-size:0.9em;">&mdash; Rafters correspondent, public meetings</span></div>
-                        <div>Point of order. I have sat through every one of these meetings, which is more than I can say for most of the county. My findings. The limit is three minutes. One gentleman used three minutes and eight seconds and was barred from the building for a year. Under the 2025 policy, if you wish to appeal a ban, the county sends you to its Sexually Oriented Business Board, the panel that ordinarily hears permit appeals from strip clubs. I did not make that up. I lack the imagination. Finally, applause is prohibited. I have wings. I have been keeping them very still.</div>
+                        <div>Point of order. I have sat through every one of these meetings, which is more than I can say for most of the county. My findings. The limit is three minutes. In 2024 one gentleman used three minutes and eight seconds and was barred from the building for a year. He appealed and was let back in the next month. Under the policy adopted in 2025, an appeal of a ban went to the county&#39;s Sexually Oriented Business Board, the panel that ordinarily hears permit appeals from strip clubs. I did not make that up. I lack the imagination. The county has since moved appeals to its Civil Service Commission. Finally, applause is prohibited, except during proclamations. I have wings. I have been keeping them very still.</div>
                     </div>
                 </div>
                 <div class="interactive-card" onclick="revealCard(this, 'card2-3', 15)">
@@ -2316,6 +2312,10 @@
                     <li style="margin:0.35rem 0;">&ldquo;Tarrant County Republicans weigh their future.&rdquo; <em>The Texas Tribune</em>, Nov. 20, 2026. <a href="https://www.texastribune.org/2026/11/20/texas-tarrant-county-republicans-future-matt-krause/" target="_blank" rel="noopener">texastribune.org</a></li>
                     <li style="margin:0.35rem 0;">Tarrant County, Office of the County Judge (biography and stated accomplishments). <a href="https://www.tarrantcountytx.gov/en/county-judge.html" target="_blank" rel="noopener">tarrantcountytx.gov</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;In Texas&#39; biggest purple county, this far-right Republican is creating a playbook for local governing.&rdquo; ProPublica / <em>The Texas Tribune</em>, Oct. 11, 2024. <a href="https://www.texastribune.org/2024/10/11/texas-tarrant-county-tim-ohare-far-right/" target="_blank" rel="noopener">texastribune.org</a></li>
+                    <li style="margin:0.35rem 0;">Tarrant County Commissioners Court, Rules of Decorum (current text). <a href="https://www.tarrantcountytx.gov/content/main/en/commissioners-court/rules-of-decorum.html" target="_blank" rel="noopener">tarrantcountytx.gov</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;Pastor banned from Tarrant County Commissioners Court is now allowed back in the building.&rdquo; KERA News, Aug. 20, 2024. <a href="https://www.keranews.org/government/2024-08-20/pastor-banned-from-tarrant-county-commissioners-court-is-now-allowed-back-in-the-building" target="_blank" rel="noopener">keranews.org</a></li>
+                    <li style="margin:0.35rem 0;">KERA News, report on the proposed decorum policy, Jan. 27, 2025 (appeals board). <a href="https://www.keranews.org/government/2025-01-27/tarrant-county-commissioners-court-new-rules" target="_blank" rel="noopener">keranews.org</a></li>
+                    <li style="margin:0.35rem 0;">&ldquo;New rules limit public speaking, discussion topics at Tarrant County Commissioners Court.&rdquo; KERA News, Feb. 11, 2026. <a href="https://www.keranews.org/news/2026-02-11/new-rules-limit-public-speaking-discussion-topics-at-tarrant-county-commissioners-court" target="_blank" rel="noopener">keranews.org</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;Tarrant County residents push back against bans from Commissioners Court meetings.&rdquo; KERA News, July 15, 2024. <a href="https://www.keranews.org/government/2024-07-15/tarrant-county-residents-push-back-against-bans-from-commissioners-court-meetings" target="_blank" rel="noopener">keranews.org</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;More arrests made at Tarrant County Commissioners Court.&rdquo; KERA News, Jan. 28, 2025 (decorum policy). <a href="https://www.keranews.org/government/2025-01-28/more-arrests-made-at-tarrant-county-commissioners-court-during-discussions-about-courtroom-behavior" target="_blank" rel="noopener">keranews.org</a></li>
                     <li style="margin:0.35rem 0;">&ldquo;Free speech lawsuits against Tarrant County judge awaiting decision from U.S. appeals court.&rdquo; KERA News / Fort Worth Report, Aug. 28, 2026. <a href="https://www.keranews.org/news/2026-08-28/free-speech-lawsuits-against-tarrant-county-judge-awaiting-decision-from-us-appeals-court" target="_blank" rel="noopener">keranews.org</a></li>
