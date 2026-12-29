@@ -33,23 +33,72 @@ The exact replacements are in `tools/election_2026_update.py`.
 
 ## New: Focus on Fort Worth
 
-File: `Focus on Fort Worth (Trailblazer Trek).html` (built by
-`tools/build_focus_fort_worth.py` from the Chapter 18 platform). Eight sections,
-1,405 points, same resume, integrity-code, and completion-report behavior as a
-chapter. It is linked from the index under "Special Trek" and from Chapters 7
-and 8, and it is in the integrity verifier's manual-fallback list.
+File: `Focus on Fort Worth (Trailblazer Trek).html`, built by
+`tools/build_focus_fort_worth.py` from the Chapter 18 platform, with the prose
+in `tools/focus_fort_worth_content.py`. Ten sections, 2,070 points, roughly
+90 minutes. Same resume, integrity-code, and completion-report behavior as a
+chapter. Linked from the index under "Special Trek" and from Chapters 7 and 8,
+and listed in the integrity verifier's manual-fallback list.
 
-1. Why Tarrant County Is Worth Watching
-2. County Government in Action: The Commissioners Court, 2023 to 2026
-3. A Special Election Surprise: Senate District 9
-4. November 2026: The County Changes Hands
-5. City Hall: Nonpartisan Elections and an Open Mayor's Race
-6. Who Runs the Schools? The Fort Worth ISD Takeover
-7. Civil Society: From a Facebook Group to Civic Life
-8. Your Turn: Taking Part in Tarrant County
+1. Why Tarrant County Is Worth Watching (cast list and timeline)
+2. The County Judge and the Rules of the Room
+3. Drawing the Lines: The 2025 Precinct Redistricting
+4. Where You Vote: Polling Places and Election Administration
+5. A Special Election Surprise: Senate District 9
+6. November 2026: The County Changes Hands
+7. City Hall: The Mayor, the Manager, and an Open Race
+8. Who Runs the Schools? The Fort Worth ISD Takeover
+9. Civil Society: From Online Groups to Real-Life Action
+10. Your Turn: Taking Part in Tarrant County
+
+Ol' Stew (art from the Texas City Manager simulation) is the guide: his head
+replaces the emoji in the header, hero, and index card, and each section has
+an "Ol' Stew says" box. Section 7 links to the Texas City Manager simulation
+as an optional, unscored exercise.
 
 It is not counted as a numbered chapter, has no test-bank items, no lecture
 deck, and no ALIGNMENT.md row yet.
+
+### Editorial approach on the contested material
+
+Sections 2 through 4 document County Judge O'Hare's record on public comment,
+redistricting, and voting sites in detail: dates, votes, numbers, his stated
+reasons, critics' arguments, and how courts ruled. The text does not itself
+call these actions suppression of speech or voting; it reports who said so and
+why, and what the officials answered. Two facts keep the account balanced and
+should stay in: courts have so far ruled for the county (speech suits dismissed
+or narrowed, the map upheld), and the 2023 tax package passed unanimously.
+People who were removed or arrested at meetings are described but not named.
+
+### Photo wishlist
+
+`figure()` looks for `images/<slot>.jpg|.jpeg|.png|.webp`. Drop a file in with
+the slot name, rerun the builder, and it replaces the stock image. Until then
+each slot falls back to an image already in the repo.
+
+| Slot filename | What to find | Where to look |
+|---|---|---|
+| `fw_skyline` | Fort Worth skyline, or the Stockyards cattle drive with longhorns | Wikimedia Commons; Visit Fort Worth media kit; your own photo |
+| `fw_commissioners_court` | Tarrant County Commissioners Court in session, or the Administration Building at 100 E. Weatherford | Tarrant County media office; your own photo from the public gallery |
+| `fw_precinct_maps` | Side-by-side commissioner precinct maps, before (2021) and after (Map 7, 2025) | Tarrant County redistricting page (public record); exhibits to the Fifth Circuit opinion |
+| `fw_polling_place` | A Tarrant County vote center with a line, or the UT Arlington Maverick Activities Center on an election day | Your own photo; UTA student media (ask) |
+| `fw_sd9_map` | Map of Texas Senate District 9 | Texas Legislative Council district viewer (state work, free to use with credit) |
+| `fw_courthouse` | The 1895 Tarrant County Courthouse, ideally with the Sept. 1, 2026 rally on the steps | Wikimedia Commons for the building; Fort Worth Report for the rally (ask) |
+| `fw_city_hall` | New Fort Worth City Hall at 100 Energy Way, or a council meeting | City of Fort Worth newsroom |
+| `fw_fwisd` | Fort Worth ISD administration building or a board of managers meeting | FWISD communications; your own photo |
+| `fw_weird_moms_club` | Already added from the screenshot you supplied. A photo of a clothing drive, grocery delivery, or the Weird Mom Prom would be stronger | Ask the group; they have been generous with press photos |
+| `fw_tcc_trinity_river` | TCC Trinity River campus, or students registering voters on campus | TCC marketing; your own photo |
+
+Also worth finding, for possible inline use: official portraits of Tim O'Hare,
+Alisa Simmons, Taylor Rehmet, Mattie Parker, and Jay Chapa (county, Senate,
+and city websites); a photo of a packed commissioners court overflow room;
+a 817 Gather or similar meet-up; a True Texas Project or precinct-chair
+meeting, for balance in Section 9.
+
+Rights: Wikimedia Commons files state their license. Texas local government
+photos are not automatically public domain, so credit them and ask if unsure.
+News photos need permission. The Weird Moms logo screenshot is used to
+identify the group; please confirm with them that they are comfortable with it.
 
 ## Verify before or shortly after the term starts
 
@@ -70,11 +119,11 @@ either way, but each deserves a second look in January and February 2027.
   card, and test-bank item 4.A2 on the lieutenant governor's power.
 - **Education commissioner and takeovers.** Whether Commissioner Morath is
   replaced on January 19, who replaces him, and what happens to the Fort Worth
-  ISD board of managers (Chapter 18, Focus section 6).
+  ISD board of managers (Chapter 18, Focus section 8).
 - **ESA program and data centers.** Both depend on the 2027 session
   (Chapters 12 and 17).
 - **Fort Worth mayor's race.** Filing closes in mid-February; election
-  May 1, 2027 (Focus section 5 and section 8).
+  May 1, 2027 (Focus sections 7 and 10).
 - **Vote totals.** Statewide margins are deliberately not quoted in the
   chapters. The Tarrant County judge result (about 56 to 44) is from local
   television reporting of complete returns.
@@ -96,7 +145,8 @@ Statewide results and implications (The Texas Tribune unless noted):
 - House District 93 special election (FOX 4): https://www.fox4news.com/news/gov-abbott-sets-special-election-texas-house-district-93-after-winner-ruled-ineligible
 
 Fort Worth and Tarrant County: listed on the Review page of the Focus on Fort
-Worth trek. Two Fort Worth Report articles on the Fort Worth Weird Moms could
-not be retrieved by the tool used for this pass (the site blocks automated
-access), so only what their headlines state is used; please read them and
-correct or enrich Section 7 as needed.
+Worth trek (about three dozen sources, including The Texas Tribune, KERA,
+Fort Worth Report, ProPublica, the Fifth Circuit opinion, and county and city
+pages). Open items specific to the trek: the free-speech appeal at the Fifth
+Circuit, the lawsuit over the 2026 polling sites, and the outcome of the
+House District 93 special election.
