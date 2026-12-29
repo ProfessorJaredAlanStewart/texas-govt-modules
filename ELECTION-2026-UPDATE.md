@@ -56,6 +56,13 @@ replaces the emoji in the header, hero, and index card, and each section has
 an "Ol' Stew says" box. Section 7 links to the Texas City Manager simulation
 as an optional, unscored exercise.
 
+The Pigeon Post flock from the same simulation also appears: a "Meet the
+Flock" roster in Section 1 and twelve short dispatches, one or two per section,
+each by the pigeon whose beat fits (Roberta on meeting rules, Scout on district
+lines, Fred on polling-place distance, Penny on campaign money, and so on).
+Every dispatch carries a sourced fact; the jokes are about process and
+pigeons, never about a party or a person. They are unscored.
+
 It is not counted as a numbered chapter, has no test-bank items, no lecture
 deck, and no ALIGNMENT.md row yet.
 
