@@ -362,7 +362,7 @@ individual participation counts for most.
 {
   const s = k.slide("When Austin overrules city hall", "Preemption");
   k.figure(s, "tx7_fort_worth_city_hall.jpg", 8.5, 1.95, 4.2, 2.2, null);
-  s.addText("Because cities are creatures of the state, the Legislature can override local ordinances. As Texas cities have grown more urban and more liberal while the Legislature has remained conservative, preemption has become one of the sharpest conflicts in state politics. The sharpest recent example is HB 2127 (2023), the \"Regulatory Consistency Act\" that critics call the \"Death Star\" bill. Houston, San Antonio, and El Paso sued; a Travis County judge struck it down in 2023, but the Third Court of Appeals reversed in July 2025 for lack of standing, so the law is in effect.", {
+  s.addText("Because cities are creatures of the state, the Legislature can override local ordinances. As Texas cities have grown more urban and more liberal while the Legislature remained conservative, preemption became one of the sharpest conflicts in state politics. The sharpest recent example is HB 2127 (2023), the \"Regulatory Consistency Act\" that critics call the \"Death Star\" bill. Houston, San Antonio, and El Paso sued; a Travis County judge struck it down in 2023, but the Third Court of Appeals reversed in July 2025 for lack of standing, so the law is in effect.", {
     x: M, y: 1.95, w: 7.6, h: 1.1, isTextBox: true, margin: 0,
     fontFace: B, fontSize: 11.5, color: C.BODY, lineSpacing: 15, valign: "top",
   });
