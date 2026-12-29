@@ -35,7 +35,7 @@ The exact replacements are in `tools/election_2026_update.py`.
 
 File: `Focus on Fort Worth (Trailblazer Trek).html`, built by
 `tools/build_focus_fort_worth.py` from the Chapter 18 platform, with the prose
-in `tools/focus_fort_worth_content.py`. Ten sections, 2,085 points, roughly
+in `tools/focus_fort_worth_content.py`. Ten sections, 2,115 points, roughly
 90 minutes. Same resume, integrity-code, and completion-report behavior as a
 chapter. Linked from the index under "Special Trek" and from Chapters 7 and 8,
 and listed in the integrity verifier's manual-fallback list.
@@ -56,12 +56,28 @@ replaces the emoji in the header, hero, and index card, and each section has
 an "Ol' Stew says" box. Section 7 links to the Texas City Manager simulation
 as an optional, unscored exercise.
 
-The Pigeon Post flock from the same simulation also appears: a "Meet the
-Flock" roster in Section 1 and eleven short dispatches, one or two per section,
+Ol' Stew and the Pigeon Post flock are introduced on the trek's home page, in
+an expandable "Meet your guides" box under the banner, so no section has to
+stop and introduce them. The flock files twelve short dispatches across the sections,
 each by the pigeon whose beat fits (Roberta on meeting rules, Scout on district
 lines, Fred on polling-place distance, Penny on campaign money, and so on).
 Every dispatch carries a sourced fact; the jokes are about process and
 pigeons, never about a party or a person. They are unscored.
+
+**Added Dec. 29, 2026: the county party and a case study on the right.**
+Section 6 has a new card, "Inside a county party: the Bo French years": how
+county and precinct chairs are chosen and removed, French's election as chair
+in 2023, what he pointed to, the 2024 and 2025 controversies and his responses,
+his 2026 Railroad Commission primary win and general-election loss (statewide
+and Tarrant County figures), and the two readings of what it meant. Section 9
+has a new card, "Case study on the right: True Texas Project," written as a
+parallel to the Fort Worth Weird Moms case study: origins as the NE Tarrant Tea
+Party in 2009, how it organizes, the 2019 controversy and rename, the 2024
+Botanic Garden conference as a First Amendment question, and its September
+2026 meeting. Each card is worth 15 points. Three photos were added
+(`fw_bo_french`, `fw_true_texas_meeting`, `fw_true_texas_flyer`); the two news
+photos carry a "photographer credit pending" line until the credits and
+clearance are confirmed. People in the meeting photo are not named.
 
 It is not counted as a numbered chapter, has no test-bank items, no lecture
 deck, and no ALIGNMENT.md row yet.
