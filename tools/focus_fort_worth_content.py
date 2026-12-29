@@ -469,6 +469,9 @@ S[10] = dict(emoji="&#128205;", title="Your Turn: Taking Part in Tarrant County"
     "<strong>Speak.</strong> Sign up to comment at a meeting, or send a short, specific message to the official who represents you. Local officials hear from far fewer constituents than you would guess.",
     "<strong>Join.</strong> Section 9&#39;s lesson applies: people who act through an organization &mdash; of whatever viewpoint &mdash; are heard more clearly than people who act alone.",
     "<strong>Serve.</strong> Cities and counties fill dozens of volunteer boards and commissions, and every election needs poll workers from both parties. Students are eligible for many of these roles."])
+ + gamebox("Find the actual room: Show Up in Fort Worth",
+   "Ready to go? <strong>Show Up in Fort Worth</strong> is a free field guide written by the author of this trek. It lists when the city council, the commissioners court, the school boards, and the college board meet; how to sign up to speak; how to look up every official who represents your address; and what to expect at your first meeting. It is a how-to guide. It does not endorse candidates or causes.",
+   "https://jaredalanstewart.com/show-up-fort-worth.html", label="Open Show Up in Fort Worth", icon="&#128506;&#65039;", note="opens in a new tab; not scored")
  + stew("That&#39;s the tour. You now know more about how this county runs than most people who&#39;ve lived here forty years. Don&#39;t waste it. Pick one meeting, go once, and sit in the back if you want. The pigeons and I will save you a seat.", pose="hammock")
  + pigeon("Ma Ferguson", "Final dispatch, from the coop",
    "This is the assignment desk. The flock will be at the next meeting, and the one after that. We get the rafters. You get a chair, a microphone, and three minutes, which is three more minutes than any of us has ever been offered. Use them. That is all. Do not touch the hair.")
@@ -622,6 +625,7 @@ refs = [
  link("&ldquo;How a Fort Worth moms group is making a difference in the community.&rdquo; NBC 5 Dallas-Fort Worth.", "https://www.nbcdfw.com/news/local/how-a-fort-worth-moms-group-is-making-a-difference-in-the-community-from-a-social-group-to-service-work/3331654/"),
  link("&ldquo;In Tarrant County, a Grassroots Coalition Pushes Back.&rdquo; <em>The Texas Observer</em>, 2025.", "https://www.texasobserver.org/tarrant-county-redistricting-grassroots-pushback/"),
  link("&ldquo;Advocates demand increased voting access as Tarrant County considers cutting polling sites.&rdquo; KERA News / Fort Worth Report, Sept. 1, 2026.", "https://www.keranews.org/news/2026-09-01/advocates-demand-increased-voting-access-as-tarrant-county-considers-cutting-polling-sites"),
+ link("Jared Alan Stewart, &ldquo;Show Up in Fort Worth: A Field Guide to Local Government.&rdquo;", "https://jaredalanstewart.com/show-up-fort-worth.html"),
  link("Tarrant County Elections Administration &mdash; registration, polling places, sample ballots, and results.", "https://www.tarrantcountytx.gov/en/elections.html"),
  "Robert D. Putnam, <em>Bowling Alone: The Collapse and Revival of American Community</em> (2000) &mdash; the standard source on social capital. Mark Granovetter, &ldquo;The Strength of Weak Ties,&rdquo; <em>American Journal of Sociology</em> 78 (1973).",
  link("Texas Education Code &sect; 39A.111 (state intervention after five years of unacceptable campus ratings; enacted by House Bill 1842, 2015).", "https://statutes.capitol.texas.gov/Docs/ED/htm/ED.39A.htm"),

@@ -158,13 +158,13 @@ def guides_box(g):
             '                </div>\n            </details>\n\n')
 
 
-def gamebox(title, text, url):
+def gamebox(title, text, url, label="Play Texas City Manager", icon="&#127918;", note="opens in a new tab; optional and not scored"):
     return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
             f'                    {stew_pose("present")}\n'
             '                    <div style="flex:1 1 220px; min-width:0;">\n'
-            f'                        <div class="definition-term">&#127918; {title}</div>\n'
+            f'                        <div class="definition-term">{icon} {title}</div>\n'
             f'                        <div>{text}</div>\n'
-            f'                        <p style="margin:0.6rem 0 0;"><a href="{url}" target="_blank" rel="noopener"><strong>Play Texas City Manager &rarr;</strong></a> (opens in a new tab; optional and not scored)</p>\n'
+            f'                        <p style="margin:0.6rem 0 0;"><a href="{url}" target="_blank" rel="noopener"><strong>{label} &rarr;</strong></a> ({note})</p>\n'
             '                    </div>\n                </div>\n')
 
 
