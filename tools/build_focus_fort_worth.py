@@ -57,18 +57,59 @@ def figure(slot, fallback, alt, cap, credit=None):
 
 
 def stew(text):
-    return ('                <div class="definition-box" style="display:flex; gap:1rem; align-items:flex-start;">\n'
+    return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
             f'                    <img src="{STEW_IMG}" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">\n'
-            '                    <div>\n'
+            '                    <div style="flex:1 1 220px; min-width:0;">\n'
             '                        <div class="definition-term">Ol&#39; Stew says</div>\n'
             f'                        <div>{text}</div>\n'
             '                    </div>\n                </div>\n')
 
 
+FLOCK = {
+    "Ma Ferguson": ("ma_ferguson", "Coop manager and assignment editor", "a gray pigeon with an enormous silver bouffant and pearl earrings"),
+    "Roberta": ("roberta", "Rafters correspondent, public meetings", "a pigeon in a judge&#39;s robe and powdered wig holding a gavel"),
+    "Scout": ("scout", "Aerial reconnaissance", "a pigeon in an aviator cap and goggles with binoculars and a Texas flag patch"),
+    "Farm-to-Market Fred": ("farm_to_market_fred", "Traffic and transportation", "a pigeon in an FM trucker cap and a high-visibility vest holding a traffic cone"),
+    "Penny": ("penny", "Money desk", "a pigeon in spectacles, pearls, and a burgundy jacket clutching a money bag"),
+    "Stormy": ("stormy", "Political weather", "a pigeon in a yellow raincoat and rain boots carrying a weather vane"),
+    "Spindletop": ("spindletop", "Business desk", "a pigeon in an oilfield hard hat holding rolled-up plans"),
+    "Sam Houston": ("sam_houston", "Housing and rooftops", "a pigeon in a cowboy hat, red bandana, and a vest with a star"),
+    "Dewey": ("dewey", "Library and long explanations", "a pigeon in a bow tie and vest carrying a stack of books labeled Taxes, Bonds, Council, and Growth"),
+    "Mockingbird": ("mockingbird", "Neighborhood desk", "a pigeon in a feathered hat and a cape embroidered with a mockingbird"),
+    "Lady Bird": ("lady_bird", "Water and sewer", "a pigeon with an updo, pearls, and a blue dress holding a rolled blueprint"),
+}
+
+
+def pigeon(name, dateline, text):
+    slug, beat, alt = FLOCK[name]
+    return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start; background:#fbf6e9; border-left:5px solid #b8860b;">\n'
+            f'                    <img src="images/pigeon_{slug}.webp" alt="{name}, {alt}" width="84" style="width:84px; height:auto; flex-shrink:0;" loading="lazy">\n'
+            '                    <div style="flex:1 1 220px; min-width:0;">\n'
+            f'                        <div style="font-size:0.78rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700; color:#7a5c00;">&#128330;&#65039; Pigeon Post &middot; {dateline}</div>\n'
+            f'                        <div class="definition-term" style="margin-top:0.15rem;">{name} <span style="font-weight:400; font-size:0.9em;">&mdash; {beat}</span></div>\n'
+            f'                        <div>{text}</div>\n'
+            '                    </div>\n                </div>\n')
+
+
+def flock_roster(intro, lines):
+    cells = "".join(
+        '                        <div style="flex:1 1 150px; max-width:190px; text-align:center;">\n'
+        f'                            <img src="images/pigeon_{FLOCK[n][0]}.webp" alt="{n}, {FLOCK[n][2]}" width="96" style="width:96px; height:auto;" loading="lazy">\n'
+        f'                            <div style="font-weight:700;">{n}</div>\n'
+        f'                            <div style="font-size:0.88rem;">{FLOCK[n][1]}. {line}</div>\n'
+        '                        </div>\n' for n, line in lines)
+    return ('                <div class="definition-box" style="background:#fbf6e9; border-left:5px solid #b8860b;">\n'
+            '                    <div class="definition-term">&#128330;&#65039; Meet the Flock: the Pigeon Post newsroom</div>\n'
+            f'                    <div>{intro}</div>\n'
+            '                    <div style="display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; margin-top:1rem;">\n'
+            f'{cells}'
+            '                    </div>\n                </div>\n')
+
+
 def gamebox(title, text, url):
-    return ('                <div class="definition-box" style="display:flex; gap:1rem; align-items:flex-start;">\n'
+    return ('                <div class="definition-box" style="display:flex; flex-wrap:wrap; gap:1rem; align-items:flex-start;">\n'
             f'                    <img src="{STEW_IMG}" alt="" width="72" height="72" style="width:72px; height:72px; border-radius:50%; flex-shrink:0; border:2px solid #005a87;">\n'
-            '                    <div>\n'
+            '                    <div style="flex:1 1 220px; min-width:0;">\n'
             f'                        <div class="definition-term">&#127918; {title}</div>\n'
             f'                        <div>{text}</div>\n'
             f'                        <p style="margin:0.6rem 0 0;"><a href="{url}" target="_blank" rel="noopener"><strong>Play Texas City Manager &rarr;</strong></a> (opens in a new tab; optional and not scored)</p>\n'
